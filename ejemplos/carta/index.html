@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Picada La Esquina · Carta (ejemplo de Letrero Digital)</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Picada de barrio: verde botella del letrero, mostaza de la salsa, hule blanco. */
+:root{--ve:#1f4d3a;--veh:#143426;--mo:#e8b23a;--ti:#1a1d1b;--mu:#5d6660;--li:#e7ebe8;--bg:#fff;--so:#f4f6f5}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 "Public Sans",system-ui,sans-serif;color:var(--ti);background:var(--bg);padding-bottom:96px}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;margin:0;line-height:1.05}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--mo);outline-offset:2px}
+.demo{background:var(--ti);color:#fff;font-size:12.5px;text-align:center;padding:7px 12px}
+.demo a{color:var(--mo)}
+header{background:var(--ve);color:#fff;padding:22px 18px 20px;position:relative;overflow:hidden}
+header::after{content:"";position:absolute;right:-40px;top:-40px;width:180px;height:180px;border-radius:50%;background:var(--mo);opacity:.18}
+header h1{font-size:40px;letter-spacing:-.01em}
+.sub{opacity:.9;margin-top:4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{font-size:13px;font-weight:700;padding:4px 10px;border-radius:99px;background:rgba(255,255,255,.14)}
+.chip.ab{background:#2fae66}.chip.ce{background:#b23a2e}
+nav.cat{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--li);display:flex;gap:6px;overflow-x:auto;padding:10px 12px;scrollbar-width:none}
+nav.cat a{flex:none;text-decoration:none;color:var(--ti);font-weight:700;font-size:14px;padding:8px 14px;border-radius:99px;background:var(--so)}
+nav.cat a.on{background:var(--ve);color:#fff}
+main{max-width:640px;margin:0 auto}
+.dia{margin:16px 14px;border-radius:18px;background:var(--mo);padding:16px 16px 14px;display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:end}
+.dia h2{font-size:22px}
+.dia p{margin:0;font-size:14.5px}
+.dia b{font-family:"Bricolage Grotesque";font-size:28px}
+section{padding:8px 0 6px}
+section>h2{font-size:24px;padding:14px 16px 6px}
+.it{display:grid;grid-template-columns:72px 1fr auto;gap:12px;align-items:center;padding:12px 16px;border-top:1px solid var(--li);background:none;border-left:0;border-right:0;border-bottom:0;width:100%;text-align:left;color:inherit}
+.it img{width:72px;height:72px;border-radius:14px;object-fit:cover;background:var(--so)}
+.it h3{font-family:"Public Sans";font-weight:700;font-size:16.5px}
+.it p{margin:2px 0 0;font-size:13.5px;color:var(--mu);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.it .pr{font-weight:700;white-space:nowrap}
+.tag{display:inline-block;font-size:11px;font-weight:700;color:var(--ve);background:#e3efe8;border-radius:6px;padding:1px 6px;margin-left:6px;vertical-align:2px}
+.info{margin:18px 14px;padding:16px;border-radius:18px;background:var(--so)}
+.info h2{font-size:20px;margin-bottom:8px}
+.info table{width:100%;border-collapse:collapse;font-size:14.5px}
+.info td{padding:5px 0;border-top:1px solid var(--li)}
+.info td+td{text-align:right}
+.info tr.hoy td{font-weight:700}
+.qr{display:flex;gap:14px;align-items:center}
+.cred{font-size:11.5px;color:var(--mu);padding:8px 16px 24px}
+.cred a{color:var(--mu)}
+/* ficha del plato */
+dialog{border:0;padding:0;margin:auto auto 0;width:100%;max-width:640px;border-radius:22px 22px 0 0;max-height:92vh;overflow:auto}
+dialog::backdrop{background:rgba(20,30,25,.55)}
+@media(min-width:700px){dialog{margin:auto;border-radius:22px}}
+.fi img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.fi .tx{padding:18px 18px 22px}
+.fi h2{font-size:28px}
+.fi .pr{font-family:"Bricolage Grotesque";font-weight:800;font-size:26px;margin-top:6px}
+.fi p{color:#333;margin:10px 0 0}
+.fi ul{margin:10px 0 0;padding-left:18px;color:var(--mu);font-size:14.5px}
+.cerrar{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:22px}
+.cant{display:flex;align-items:center;gap:14px;margin-top:16px}
+.cant button{width:44px;height:44px;border-radius:12px;border:2px solid var(--li);background:#fff;font-size:22px;font-weight:700}
+.cant output{font-weight:800;font-size:20px;min-width:2ch;text-align:center}
+.add{margin-top:16px;width:100%;min-height:52px;border:0;border-radius:14px;background:var(--ve);color:#fff;font-weight:800;font-size:17px}
+/* barra de pedido */
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:9;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--li);display:flex;gap:10px;max-width:640px;margin:0 auto}
+.barra button{flex:1;min-height:52px;border-radius:14px;border:0;font-weight:800;font-size:16px}
+.ws{background:#1f9d55;color:#fff}
+.ped{background:var(--mo);color:var(--ti)}
+.ped[hidden]{display:none}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--ti);color:#fff;padding:12px 16px;border-radius:12px;font-size:14px;max-width:90vw;z-index:20;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.on{opacity:1}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="demo">Ejemplo hecho por <a href="../../letrero-digital/">Letrero Digital</a> · negocio y precios inventados</div>
+<header>
+  <h1>Picada La Esquina</h1>
+  <div class="sub">Comida casera · Maipú</div>
+  <div class="chips"><span class="chip" id="estado">·</span><span class="chip">★ 4,7 en Google</span><span class="chip">Débito y crédito</span></div>
+</header>
+<nav class="cat" id="cat" aria-label="Secciones de la carta"></nav>
+<main>
+  <div class="dia" id="dia"></div>
+  <div id="carta"></div>
+  <div class="info" id="horario"><h2>Horario</h2><table id="tabla"></table></div>
+  <div class="info"><div class="qr"><svg width="74" height="74" viewBox="0 0 21 21" aria-hidden="true"><rect width="21" height="21" fill="#fff"/><path fill="#1a1d1b" d="M0 0h7v7H0zm2 2v3h3V2zm12-2h7v7h-7zm2 2v3h3V2zM0 14h7v7H0zm2 2v3h3v-3zM9 0h2v2H9zm0 3h1v3H9zm2 2h2v2h-2zm-2 4h3v2H9zm4-1h2v3h-2zM8 13h2v2H8zm3 1h3v1h-3zm4-1h2v2h-2zm2 2h3v2h-3zm-4 2h2v4h-2zm4 2h4v2h-4zM0 9h2v2H0zm3 0h3v1H3zm15-1h3v2h-3zm-2 1h1v3h-1z"/></svg><div><b>Esta carta tiene su QR</b><br><span style="color:var(--mu);font-size:14px">Va impreso en cada mesa. El cliente lo escanea y ve todo esto, con fotos.</span></div></div></div>
+  <div class="cred">Fotos de Wikimedia Commons, usadas como referencia: <span id="creditos"></span>. En tu carta van las fotos de tus platos.</div>
+</main>
+<div class="barra"><button class="ped" id="ver" hidden>Ver pedido</button><button class="ws" id="ws">Pedir por WhatsApp</button></div>
+<dialog id="ficha" aria-label="Detalle del plato"><div class="fi" id="fi"></div></dialog>
+<div class="toast" id="toast" role="status"></div>
+<script>
+const C=[
+ {t:"Platos de la casa",i:[
+  {id:"cazuela",n:"Cazuela de vacuno",p:6900,d:"Osobuco, zapallo, papa, choclo y arroz, como la de la casa. Con pebre y pan amasado.",x:["Plato contundente","Pan amasado incluido"],tag:"La más pedida",c:"TUTOXIC, CC BY-SA 4.0",u:"https://commons.wikimedia.org/wiki/File:Cazuela_de_Vacuno.jpg"},
+  {id:"pastel",n:"Pastel de choclo",p:7500,d:"Pastelera de choclo gratinada con azúcar sobre pino de carne, pollo, huevo y aceituna. Sale en greda.",x:["Solo en temporada de choclo","Sale en paila de greda"],c:"Paloma Baytelman, CC BY-SA 2.0",u:"https://commons.wikimedia.org/wiki/File:Pastel_de_choclo.jpg"},
+  {id:"porotos",n:"Porotos granados",p:6200,d:"Porotos con mazamorra de choclo, zapallo y albahaca. Con ensalada chilena.",x:["Vegetariano"],c:"Pachanka, CC BY-SA 4.0",u:"https://commons.wikimedia.org/wiki/File:Porotos_granados_and_Chilean_salad.jpg"}]},
+ {t:"Para compartir",i:[
+  {id:"chorrillana",n:"Chorrillana para dos",p:12900,d:"Papas fritas caseras con carne, cebolla caramelizada y huevos fritos.",x:["Para 2 personas"],tag:"Para compartir",c:"P R, CC BY 2.0",u:"https://commons.wikimedia.org/wiki/File:Chorrillana.jpg"},
+  {id:"empanadas",n:"Empanada de pino",p:2900,d:"Al horno, con pino de carne picada a cuchillo, huevo, aceituna y pasas (si no las quieres, avisa).",x:["Viernes y sábado salen del horno a las 12:00"],c:"J B, CC BY 2.0",u:"https://commons.wikimedia.org/wiki/File:Empanada_de_pino.jpg"},
+  {id:"completo",n:"Completo italiano",p:3200,d:"Vienesa, palta, tomate y mayo casera en pan recién horneado.",x:["Agrega chucrut sin costo"],c:"Paul Lowry, CC BY 2.0",u:"https://commons.wikimedia.org/wiki/File:Completo_italiano.jpg"}]},
+ {t:"Postres y bebidas",i:[
+  {id:"mote",n:"Mote con huesillo",p:2500,d:"Huesillos cocidos en su jugo, con mote de trigo. Bien helado.",x:["Solo en verano"],c:"Nellu Mazilu, CC BY 2.0",u:"https://commons.wikimedia.org/wiki/File:Mote_con_huesillo.jpg"},
+  {id:"sopaipillas",n:"Sopaipillas pasadas (4)",p:2800,d:"Sopaipillas de zapallo bañadas en chancaca con canela y cáscara de naranja.",x:["Días de lluvia, también solas con pebre"],c:"Warko, CC BY-SA 3.0",u:"https://commons.wikimedia.org/wiki/File:Sopaipillas_en_Curarrehue.JPG"}]}
+];
+const H=[["Lunes",[12,30],[16,0]],["Martes",[12,30],[16,0]],["Miércoles",[12,30],[16,0]],["Jueves",[12,30],[16,0]],["Viernes",[12,30],[22,0]],["Sábado",[12,30],[22,0]],["Domingo",null,null]];
+const $=s=>document.querySelector(s),pesos=n=>"$"+n.toLocaleString("es-CL"),todo=C.flatMap(c=>c.i),ped={};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+$("#dia").innerHTML=`<div><h2>Menú del día</h2><p>Cazuela o porotos + ensalada + jugo natural + postre</p></div><b>${pesos(5900)}</b>`;
+$("#cat").innerHTML=C.map((c,k)=>`<a href="#s${k}" class="${k?"":"on"}">${esc(c.t)}</a>`).join("")+`<a href="#horario">Horario</a>`;
+$("#carta").innerHTML=C.map((c,k)=>`<section id="s${k}"><h2>${esc(c.t)}</h2>${c.i.map(x=>`<button class="it" data-id="${x.id}"><img src="../img/${x.id}-m.jpg" alt="" width="72" height="72" loading="lazy"><span><h3>${esc(x.n)}${x.tag?`<span class="tag">${esc(x.tag)}</span>`:""}</h3><p>${esc(x.d)}</p></span><span class="pr">${pesos(x.p)}</span></button>`).join("")}</section>`).join("");
+$("#creditos").innerHTML=todo.map(x=>`<a href="${x.u}" target="_blank" rel="noopener">${esc(x.n)}</a> (${esc(x.c)})`).join(" · ");
+const d=new Date(),dia=(d.getDay()+6)%7,min=d.getHours()*60+d.getMinutes();
+$("#tabla").innerHTML=H.map(([n,a,b],k)=>`<tr class="${k===dia?"hoy":""}"><td>${n}${k===dia?" (hoy)":""}</td><td>${a?`${a[0]}:${String(a[1]).padStart(2,"0")} a ${b[0]}:${String(b[1]).padStart(2,"0")}`:"Cerrado"}</td></tr>`).join("");
+const h=H[dia],ab=h[1]&&min>=h[1][0]*60+h[1][1]&&min<h[2][0]*60+h[2][1];
+$("#estado").textContent=ab?"Abierto ahora":"Cerrado ahora";$("#estado").className="chip "+(ab?"ab":"ce");
+let q=1,actual=null;
+function abrir(id){actual=todo.find(x=>x.id===id);q=1;
+ $("#fi").innerHTML=`<button class="cerrar" aria-label="Cerrar">×</button><img src="../img/${actual.id}.jpg" alt="${esc(actual.n)}"><div class="tx"><h2>${esc(actual.n)}</h2><div class="pr">${pesos(actual.p)}</div><p>${esc(actual.d)}</p><ul>${actual.x.map(t=>`<li>${esc(t)}</li>`).join("")}</ul><div class="cant"><button data-q="-1" aria-label="Uno menos">−</button><output id="q">1</output><button data-q="1" aria-label="Uno más">+</button></div><button class="add" id="add">Agregar al pedido · ${pesos(actual.p)}</button></div>`;
+ $("#ficha").showModal();}
+$("#carta").addEventListener("click",e=>{const b=e.target.closest(".it");if(b)abrir(b.dataset.id)});
+$("#ficha").addEventListener("click",e=>{
+ if(e.target===$("#ficha")||e.target.closest(".cerrar"))return $("#ficha").close();
+ const m=e.target.closest("[data-q]");if(m){q=Math.max(1,q+ +m.dataset.q);$("#q").textContent=q;$("#add").textContent=`Agregar al pedido · ${pesos(actual.p*q)}`}
+ if(e.target.closest("#add")){ped[actual.id]=(ped[actual.id]||0)+q;$("#ficha").close();barra();toast(`${q} × ${actual.n} agregado`)}});
+function barra(){const n=Object.values(ped).reduce((a,b)=>a+b,0),t=Object.entries(ped).reduce((a,[k,v])=>a+todo.find(x=>x.id===k).p*v,0);
+ $("#ver").hidden=!n;$("#ver").textContent=`Ver pedido (${n}) · ${pesos(t)}`;$("#ws").textContent=n?"Enviar pedido":"Pedir por WhatsApp"}
+function texto(){const l=Object.entries(ped).map(([k,v])=>`${v} × ${todo.find(x=>x.id===k).n}`);return l.length?"Hola! Quiero pedir:\n"+l.join("\n"):"Hola! Quiero hacer un pedido"}
+$("#ver").onclick=()=>toast(texto().replace(/\n/g," · "));
+$("#ws").onclick=()=>toast("En tu página, este botón abre tu WhatsApp con el pedido ya escrito: «"+texto().replace(/\n/g,", ")+"»");
+let tt;function toast(s){const t=$("#toast");t.textContent=s;t.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>t.classList.remove("on"),3800)}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){document.querySelectorAll("nav.cat a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}}),{rootMargin:"-40% 0px -55% 0px"});
+document.querySelectorAll("main section").forEach(s=>io.observe(s));
+</script>
+</body>
+</html>

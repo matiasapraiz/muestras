@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Barbería El Molde · Ejemplo de Letrero Digital</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Barbería de barrio: azul petróleo del sillón, latón de las tijeras, papel blanco. */
+:root{--pe:#12343b;--peh:#0b2227;--la:#c9a227;--ti:#14191a;--mu:#5c6769;--li:#e5eaeb;--so:#f3f6f6}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.55 "Public Sans",system-ui,sans-serif;color:var(--ti);background:#fff;padding-bottom:88px}
+h1,h2,h3{font-family:Oswald,system-ui,sans-serif;font-weight:700;margin:0;line-height:1.05;text-transform:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--la);outline-offset:2px}
+.demo{background:var(--ti);color:#fff;font-size:12.5px;text-align:center;padding:7px 12px}.demo a{color:var(--la)}
+.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;color:#fff;background:var(--peh)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;opacity:.55}
+.hero .tx{position:relative;padding:28px 20px 30px;max-width:640px}
+.hero h1{font-size:clamp(46px,13vw,84px);letter-spacing:.01em}
+.hero p{margin:10px 0 0;font-size:18px;max-width:30ch}
+.hero .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chip{font-size:13px;font-weight:700;padding:4px 10px;border-radius:99px;background:rgba(255,255,255,.16)}
+.chip.ab{background:#2fae66}.chip.ce{background:#b23a2e}
+.cta{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
+.b{min-height:50px;padding:12px 20px;border-radius:12px;border:0;font-weight:800;font-size:16px;text-decoration:none;display:inline-flex;align-items:center}
+.b.la{background:var(--la);color:var(--ti)}.b.ws{background:#1f9d55;color:#fff}.b.ln{background:transparent;color:inherit;border:2px solid currentColor}
+main{max-width:720px;margin:0 auto;padding:0 18px}
+section{padding:44px 0 8px}
+section>h2{font-size:34px;margin-bottom:6px}
+.lead{color:var(--mu);margin:0 0 14px}
+.sv{display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:14px 0;border-top:1px solid var(--li)}
+.sv h3{font-family:"Public Sans";font-size:17px;font-weight:700}
+.sv span{color:var(--mu);font-size:14px}
+.sv b{font-size:18px;white-space:nowrap;align-self:start}
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.gal button{padding:0;border:0;border-radius:14px;overflow:hidden;aspect-ratio:1;background:var(--so)}
+.gal img{width:100%;height:100%;object-fit:cover;display:block}
+.gal button:first-child{grid-column:span 2;aspect-ratio:16/10}
+.eq{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.eq div{background:var(--so);border-radius:14px;padding:16px}
+.eq i{font-style:normal;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--pe);color:var(--la);font-family:Oswald;font-size:20px;margin-bottom:8px}
+.eq b{display:block}.eq span{font-size:14px;color:var(--mu)}
+.rv{background:var(--so);border-radius:14px;padding:16px;margin-top:10px}
+.rv .st{color:var(--la);letter-spacing:2px}
+.rv p{margin:6px 0 4px}.rv small{color:var(--mu)}
+table{width:100%;border-collapse:collapse}td{padding:8px 0;border-top:1px solid var(--li)}td+td{text-align:right}tr.hoy td{font-weight:700}
+.cred{font-size:11.5px;color:var(--mu);padding:30px 0 20px}.cred a{color:var(--mu)}
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:9;display:flex;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--li)}
+.barra .b{flex:1;justify-content:center}
+dialog{border:0;padding:0;border-radius:20px;width:min(560px,94vw);max-height:92vh;overflow:auto}
+dialog::backdrop{background:rgba(10,20,22,.6)}
+.res{padding:20px}
+.res h2{font-size:28px;margin-bottom:4px}
+.paso{margin-top:16px}.paso>b{display:block;margin-bottom:8px}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.ops button{min-height:44px;padding:8px 14px;border-radius:10px;border:2px solid var(--li);background:#fff;font-weight:700}
+.ops button[aria-pressed=true]{border-color:var(--pe);background:var(--pe);color:#fff}
+.ops button:disabled{opacity:.35;text-decoration:line-through}
+.res .fin{margin-top:18px;width:100%;justify-content:center}
+.x{float:right;width:44px;height:44px;border-radius:50%;border:0;background:var(--so);font-size:22px}
+#foto img{display:block;max-width:94vw;max-height:88vh}
+.toast{position:fixed;left:50%;bottom:86px;transform:translateX(-50%);background:var(--ti);color:#fff;padding:12px 16px;border-radius:12px;font-size:14px;max-width:90vw;z-index:20;opacity:0;pointer-events:none;transition:opacity .2s}.toast.on{opacity:1}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="demo">Ejemplo hecho por <a href="../../letrero-digital/">Letrero Digital</a> · barbería, precios y reseñas inventados</div>
+<header class="hero">
+  <img src="../img/fade7.jpg" alt="">
+  <div class="tx">
+    <h1>Barbería El Molde</h1>
+    <p>Fades, barba y navaja en La Florida. Reserva en 20 segundos, sin llamar.</p>
+    <div class="chips"><span class="chip" id="estado">·</span><span class="chip">★ 4,9 en Google</span><span class="chip">A 3 min del metro</span></div>
+    <div class="cta"><button class="b la" data-reservar>Reservar hora</button><button class="b ln" data-ws>WhatsApp</button></div>
+  </div>
+</header>
+<main>
+  <section id="servicios"><h2>Servicios y precios</h2><p class="lead">Precios claros, sin sorpresas al pagar.</p><div id="sv"></div></section>
+  <section><h2>Trabajos recientes</h2><p class="lead">Toca una foto para verla grande.</p><div class="gal" id="gal"></div></section>
+  <section><h2>El equipo</h2><div class="eq"><div><i>J</i><b>Joaquín</b><span>Fades y diseños</span></div><div><i>C</i><b>Camila</b><span>Barba y navaja</span></div><div><i>M</i><b>Matías</b><span>Cortes de niño</span></div></div></section>
+  <section><h2>Lo que dicen</h2><p class="lead">Aquí van tus reseñas reales de Google, con nombre y estrellas.</p>
+    <div class="rv"><div class="st">★★★★★</div><p>«Reservé desde el celular en un minuto y me atendieron a la hora exacta.»</p><small>Reseña de ejemplo</small></div>
+    <div class="rv"><div class="st">★★★★★</div><p>«El mejor fade de la comuna. Siempre sales igual de bien.»</p><small>Reseña de ejemplo</small></div></section>
+  <section><h2>Horario</h2><table id="tabla"></table></section>
+  <div class="cred">Fotos de Wikimedia Commons: cortes de Classic Barbers (CC0). En tu página van tus fotos y tus trabajos.</div>
+</main>
+<div class="barra"><button class="b la" data-reservar>Reservar hora</button><button class="b ws" data-ws>WhatsApp</button></div>
+<dialog id="res"><div class="res" id="resi"></div></dialog>
+<dialog id="foto"></dialog>
+<div class="toast" id="toast" role="status"></div>
+<script>
+const S=[["Corte clásico","Tijera y máquina · 40 min",12000],["Fade o degradado","Con terminación a navaja · 45 min",14000],["Barba","Perfilado, toalla caliente y navaja · 30 min",9000],["Corte + barba","El combo más pedido · 70 min",20000],["Corte de niño","Hasta 12 años · 30 min",9000]];
+const G=["fade7","fade1","fade3","fade4","fade6"];
+const H=[["Lunes",[10,0],[20,0]],["Martes",[10,0],[20,0]],["Miércoles",[10,0],[20,0]],["Jueves",[10,0],[20,0]],["Viernes",[10,0],[21,0]],["Sábado",[10,0],[19,0]],["Domingo",null,null]];
+const $=s=>document.querySelector(s),pesos=n=>"$"+n.toLocaleString("es-CL");
+$("#sv").innerHTML=S.map(([n,d,p])=>`<div class="sv"><div><h3>${n}</h3><span>${d}</span></div><b>${pesos(p)}</b></div>`).join("");
+$("#gal").innerHTML=G.map(g=>`<button data-f="${g}" aria-label="Ver foto grande"><img src="../img/${g}.jpg" alt="Corte fade" loading="lazy"></button>`).join("");
+const d=new Date(),dia=(d.getDay()+6)%7,min=d.getHours()*60+d.getMinutes(),f=([h,m])=>`${h}:${String(m).padStart(2,"0")}`;
+$("#tabla").innerHTML=H.map(([n,a,b],k)=>`<tr class="${k===dia?"hoy":""}"><td>${n}${k===dia?" (hoy)":""}</td><td>${a?f(a)+" a "+f(b):"Cerrado"}</td></tr>`).join("");
+const h=H[dia],ab=h[1]&&min>=h[1][0]*60+h[1][1]&&min<h[2][0]*60+h[2][1];
+$("#estado").textContent=ab?"Abierto ahora":"Cerrado ahora";$("#estado").className="chip "+(ab?"ab":"ce");
+let sel={};
+function dias(){const r=[];let x=new Date();while(r.length<5){if(x.getDay()!==0)r.push(new Date(x));x.setDate(x.getDate()+1)}return r}
+function pintar(){
+ const ds=dias(),hs=["10:00","11:00","12:30","15:00","16:30","18:00","19:00"];
+ $("#resi").innerHTML=`<button class="x" aria-label="Cerrar">×</button><h2>Reserva tu hora</h2><p class="lead" style="margin:0">Tres toques y listo.</p>
+ <div class="paso"><b>1. ¿Qué te haces?</b><div class="ops">${S.map(([n])=>`<button data-k="s" data-v="${n}" aria-pressed="${sel.s===n}">${n}</button>`).join("")}</div></div>
+ <div class="paso"><b>2. ¿Qué día?</b><div class="ops">${ds.map(x=>{const v=x.toLocaleDateString("es-CL",{weekday:"short",day:"numeric"});return `<button data-k="d" data-v="${v}" aria-pressed="${sel.d===v}">${v}</button>`}).join("")}</div></div>
+ <div class="paso"><b>3. ¿A qué hora?</b><div class="ops">${hs.map((v,i)=>`<button data-k="h" data-v="${v}" aria-pressed="${sel.h===v}" ${i===2||i===5?"disabled":""}>${v}</button>`).join("")}</div></div>
+ <button class="b la fin" id="fin">${sel.s&&sel.d&&sel.h?`Confirmar: ${sel.s}, ${sel.d} a las ${sel.h}`:"Elige servicio, día y hora"}</button>`;}
+document.addEventListener("click",e=>{
+ if(e.target.closest("[data-reservar]")){pintar();$("#res").showModal()}
+ if(e.target.closest("[data-ws]"))toast("En tu página, este botón abre tu WhatsApp con un saludo ya escrito.");
+ const g=e.target.closest("[data-f]");if(g){$("#foto").innerHTML=`<img src="../img/${g.dataset.f}.jpg" alt="Corte fade">`;$("#foto").showModal()}
+});
+$("#foto").addEventListener("click",()=>$("#foto").close());
+$("#res").addEventListener("click",e=>{
+ if(e.target===$("#res")||e.target.closest(".x"))return $("#res").close();
+ const o=e.target.closest("[data-k]");if(o){sel[o.dataset.k]=o.dataset.v;pintar()}
+ if(e.target.closest("#fin")&&sel.s&&sel.d&&sel.h){$("#res").close();toast(`Listo: ${sel.s}, ${sel.d} a las ${sel.h}. En tu página, la reserva te llega por WhatsApp o a tu agenda (AgendaPro, Google Calendar).`);sel={}}
+});
+let tt;function toast(s){const t=$("#toast");t.textContent=s;t.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>t.classList.remove("on"),4200)}
+</script>
+</body>
+</html>

@@ -113,6 +113,13 @@ section{padding:72px 0}
 .cierre .btn.li{color:#fff}
 footer{background:var(--azh);color:#c6d0e6;font-size:14px;padding:22px 0}
 @media(max-width:420px){.top .btn{min-height:42px;padding:8px 14px;font-size:14px}.marca{font-size:17px}}
+.ejs{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:36px;margin-top:36px}
+.ejs figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:16px}
+.ejs .tel{width:300px;height:600px;border:10px solid var(--ti);border-radius:40px;overflow:hidden;background:#fff;box-shadow:0 24px 48px -24px rgba(0,0,0,.45);max-width:none;margin:0}
+.ejs iframe{width:375px;height:750px;border:0;transform:scale(.7467);transform-origin:0 0;display:block}
+.ejs figcaption{text-align:center;max-width:320px;display:flex;flex-direction:column;gap:6px;align-items:center}
+.ejs figcaption b{font-size:19px}.ejs figcaption span{color:var(--mu)}
+.ejs .btn.li{color:var(--az);margin-top:4px}
 </style>
 </head>
 <body>
@@ -129,7 +136,7 @@ footer{background:var(--azh);color:#c6d0e6;font-size:14px;padding:22px 0}
       <p class="sub">Hacemos la página web y la carta digital con QR de tu local, para que te encuentren en Google y te escriban por WhatsApp. Te mostramos una muestra gratis antes de cobrarte un peso.</p>
       <div class="row">
         <a class="btn ro" href="#contacto">Quiero mi muestra gratis</a>
-        <a class="btn li" href="#que-hacemos">Ver qué hacemos</a>
+        <a class="btn li" href="#ejemplos">Ver ejemplos</a>
       </div>
     </div>
   </div>
@@ -183,23 +190,19 @@ footer{background:var(--azh);color:#c6d0e6;font-size:14px;padding:22px 0}
   </div>
 </section>
 
-<section class="ej">
-  <div class="wrap ejg">
-    <div>
-      <h2>Así se ve una carta digital</h2>
-      <p class="lead">El cliente escanea el QR de la mesa o te encuentra en Google, ve la carta al tiro y te escribe con un toque. Nada de bajar PDFs ni hacer zoom a una foto.</p>
-    </div>
-    <div>
-      <div class="tel" role="img" aria-label="Ejemplo de carta digital en un celular">
-        <div class="cab"><b>Picada La Esquina</b><span>Comida casera · Maipú</span><br><span class="ab">Abierto ahora</span></div>
-        <div class="it"><span>Cazuela de vacuno</span><i>$5.900</i></div>
-        <div class="it"><span>Porotos con riendas</span><i>$5.500</i></div>
-        <div class="it"><span>Pastel de choclo</span><i>$6.900</i></div>
-        <div class="it"><span>Menú del día + jugo</span><i>$4.900</i></div>
-        <div class="ws">Pedir por WhatsApp</div>
-        <div class="qr"><svg width="38" height="38" viewBox="0 0 7 7" aria-hidden="true"><path fill="#121722" d="M0 0h3v3H0zM4 0h3v3H4zM0 4h3v3H0zM4 4h1v1H4zM6 4h1v1H6zM5 5h1v1H5zM4 6h1v1H4zM6 6h1v1H6z"/><path fill="#fff" d="M.6.6h1.8v1.8H.6zM4.6.6h1.8v1.8H4.6zM.6 4.6h1.8v1.8H.6z"/><path fill="#121722" d="M1 1h1v1H1zM5 1h1v1H5zM1 5h1v1H1z"/></svg>Escanea en la mesa</div>
-      </div>
-      <p class="nota-ej">Ejemplo con un negocio inventado.</p>
+<section class="ej" id="ejemplos">
+  <div class="wrap">
+    <h2>Ejemplos funcionando</h2>
+    <p class="lead">Tócalos: son páginas reales, hechas con negocios inventados. Así queda lo que te entregamos.</p>
+    <div class="ejs">
+      <figure>
+        <div class="tel"><iframe src="../ejemplos/carta/" title="Ejemplo de carta digital: Picada La Esquina" loading="lazy"></iframe></div>
+        <figcaption><b>Carta digital con QR</b><span>Fotos de cada plato, ficha al tocarlo y pedido armado por WhatsApp.</span><a class="btn li" href="../ejemplos/carta/" target="_blank" rel="noopener">Abrir en pantalla completa</a></figcaption>
+      </figure>
+      <figure>
+        <div class="tel"><iframe src="../ejemplos/barberia/" title="Ejemplo de página de barbería: Barbería El Molde" loading="lazy"></iframe></div>
+        <figcaption><b>Página express para barbería</b><span>Precios claros, galería de cortes y reserva en tres toques.</span><a class="btn li" href="../ejemplos/barberia/" target="_blank" rel="noopener">Abrir en pantalla completa</a></figcaption>
+      </figure>
     </div>
   </div>
 </section>
