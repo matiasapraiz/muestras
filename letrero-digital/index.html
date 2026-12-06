@@ -4,30 +4,46 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Letrero Digital · Páginas web y cartas QR para negocios de barrio</title>
-<meta name="description" content="Hacemos la página web y la carta digital con QR de tu negocio para que te encuentren en Google y te escriban por WhatsApp. Santiago de Chile.">
+<meta name="description" content="Hacemos la página web y la carta digital con QR de tu negocio para que te encuentren en Google y te escriban por WhatsApp. Te mostramos una muestra gratis antes de cobrarte. Santiago de Chile.">
 <meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1a3e8f">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CL">
 <meta property="og:title" content="Letrero Digital · Tu negocio, a la vista en Google">
-<meta property="og:description" content="Páginas web, cartas con QR y mantención mensual para negocios de barrio en Santiago.">
+<meta property="og:description" content="Páginas web, cartas con QR y mantención mensual para negocios de barrio en Santiago. Muestra gratis antes de pagar.">
 <meta property="og:image" content="https://matiasapraiz.github.io/muestras/letrero-digital/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="isotipo.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Public+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="apple-touch-icon" href="isotipo.png">
+<link rel="preload" href="fonts/alfa.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/public.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="carta.webp" as="image" fetchpriority="high">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Letrero Digital","description":"Páginas web, cartas digitales con QR y mantención mensual para negocios de barrio.","areaServed":{"@type":"City","name":"Santiago, Chile"},"email":"letrerodigital.cl@gmail.com","image":"https://matiasapraiz.github.io/muestras/letrero-digital/og.png","logo":"https://matiasapraiz.github.io/muestras/letrero-digital/isotipo.png"}
+</script>
 <style>
 /* IDEA: el letrero esmaltado del almacén de barrio (azul, borde blanco, tornillos) llevado a internet.
-   COLOR: esmalte #1a3e8f, esmalte hondo #0f2a66, blanco, papel #f2f4f8, rojo letrero #e03a2f, tinta #121722
-   TIPO: Alfa Slab One (letrero pintado) + Public Sans (texto) */
-:root{--az:#1a3e8f;--azh:#0f2a66;--bl:#fff;--pa:#f2f4f8;--ro:#e03a2f;--ti:#121722;--mu:#4a5468}
+   COLOR: esmalte #1a3e8f, esmalte hondo #0f2a66, blanco, papel #f2f4f8, rojo letrero #d4352b (contraste 4,8 con blanco), tinta #121722
+   TIPO: Alfa Slab One (letrero pintado) + Public Sans (texto), servidas desde el propio sitio
+   ORDEN: quien llega desde nuestro mensaje ya sabe quiénes somos → primero la prueba (ejemplos), después qué incluye,
+   por qué importa, cómo trabajamos, dudas resueltas y cierre. */
+@font-face{font-family:"Alfa Slab One";src:url(fonts/alfa.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Public Sans";src:url(fonts/public.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--az:#1a3e8f;--azh:#0f2a66;--bl:#fff;--pa:#f2f4f8;--ro:#d4352b;--ti:#121722;--mu:#4a5468;--am:#ffd84d}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 body{margin:0;font:17px/1.6 "Public Sans",system-ui,sans-serif;color:var(--ti);background:var(--bl)}
 a{color:inherit}
+img{max-width:100%;display:block}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
 h1,h2,h3{font-family:"Alfa Slab One",Georgia,serif;font-weight:400;line-height:1.08;margin:0;letter-spacing:.005em}
 h2{font-size:clamp(30px,5vw,46px);max-width:18ch}
 p{margin:0}
-:focus-visible{outline:3px solid var(--ro);outline-offset:3px}
+:focus-visible{outline:3px solid var(--am);outline-offset:3px}
+.salta{position:absolute;left:-999px;top:8px;background:var(--ti);color:#fff;padding:8px 14px;border-radius:8px;z-index:20}
+.salta:focus{left:8px}
 
 /* barra */
 .top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0}
@@ -41,30 +57,68 @@ p{margin:0}
   @keyframes titila{0%{opacity:1}80%{opacity:.25}83%{opacity:1}86%{opacity:.25}89%{opacity:1}}
   .marca:hover .iso{animation-duration:.7s,1.1s}
 }
-.btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 20px;border-radius:999px;font-weight:800;text-decoration:none;font-size:16px;border:2px solid transparent}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:999px;font-weight:800;text-decoration:none;font-size:16px;border:2px solid transparent;transition:transform .15s}
+.btn:active{transform:scale(.97)}
 .btn.ro{background:var(--ro);color:#fff}
 .btn.li{border-color:currentColor}
 
-/* hero: la placa */
-.hero{background:var(--pa);padding:28px 0 64px}
-.placa{position:relative;background:var(--az);color:#fff;border-radius:22px;padding:clamp(28px,6vw,64px);box-shadow:0 2px 0 var(--azh),0 18px 40px -18px rgba(15,42,102,.55);isolation:isolate}
+/* hero: la placa + los teléfonos */
+.hero{background:var(--pa);padding:20px 0 56px}
+.placa{position:relative;background:var(--az);color:#fff;border-radius:22px;padding:clamp(28px,5vw,56px);box-shadow:0 2px 0 var(--azh),0 18px 40px -18px rgba(15,42,102,.55);isolation:isolate;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:32px;align-items:center}
 .placa::before{content:"";position:absolute;inset:12px;border:3px solid #fff;border-radius:14px;z-index:-1}
 .tor{position:absolute;width:12px;height:12px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff,#b9c3d8 60%,#7d8aa6);box-shadow:inset 0 0 0 1px rgba(0,0,0,.2)}
 .tor::after{content:"";position:absolute;left:2px;right:2px;top:5px;height:2px;background:#6b7894;transform:rotate(35deg)}
 .t1{top:22px;left:22px}.t2{top:22px;right:22px}.t3{bottom:22px;left:22px}.t4{bottom:22px;right:22px}
-.placa h1{font-size:clamp(40px,8.4vw,92px);max-width:13ch}
-.placa p.sub{margin-top:18px;font-size:clamp(17px,2.2vw,21px);max-width:44ch;color:#dfe6f6}
-.placa .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.placa h1{font-size:clamp(40px,6.6vw,78px);max-width:13ch}
+.placa p.sub{margin-top:18px;font-size:clamp(17px,2.1vw,20px);max-width:44ch;color:#dfe6f6}
+.placa .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 .placa .btn.li{color:#fff}
-.enc{display:inline-block;margin-bottom:22px;background:var(--ro);color:#fff;font-weight:800;font-size:14px;padding:5px 12px;border-radius:6px;transform:rotate(-2deg)}
+.enc{display:inline-block;margin-bottom:20px;background:var(--ro);color:#fff;font-weight:800;font-size:14px;padding:5px 12px;border-radius:6px;transform:rotate(-2deg)}
 @media (prefers-reduced-motion:no-preference){
   .enc{animation:prende 1.6s steps(1) .4s both}
   @keyframes prende{0%{opacity:.15}20%{opacity:1}28%{opacity:.3}36%{opacity:1}}
 }
+.sellos{list-style:none;padding:0;margin:26px 0 0;display:flex;flex-wrap:wrap;gap:8px 18px;font-size:15px;color:#dfe6f6}
+.sellos li{display:flex;gap:7px;align-items:center}
+.sellos li::before{content:"";width:16px;height:16px;flex:none;border-radius:50%;background:var(--am) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='%23121722' stroke-width='2.2'/%3E%3C/svg%3E") center/16px no-repeat}
+.vitrina{position:relative;height:440px;text-decoration:none;display:block}
+.vitrina .cel{position:absolute;width:210px;border:7px solid var(--ti);border-radius:30px;overflow:hidden;background:#fff;box-shadow:0 24px 40px -18px rgba(0,0,0,.55);aspect-ratio:270/547}
+.vitrina .cel img{width:100%;height:100%;object-fit:cover;object-position:top}
+.vitrina .c1{left:4%;top:0;transform:rotate(-4deg);z-index:2}
+.vitrina .c2{right:2%;top:46px;transform:rotate(5deg)}
+.vitrina .eti{position:absolute;left:50%;bottom:-6px;transform:translateX(-50%) rotate(-2deg);z-index:3;background:var(--am);color:var(--ti);font-weight:800;font-size:14px;padding:6px 14px;border-radius:8px;white-space:nowrap}
+@media (prefers-reduced-motion:no-preference){
+  .vitrina .cel{transition:transform .3s}
+  .vitrina:hover .c1{transform:rotate(-6deg) translateY(-6px)}.vitrina:hover .c2{transform:rotate(7deg) translateY(-6px)}
+}
+@media(max-width:860px){
+  .placa{grid-template-columns:1fr}
+  .vitrina{height:330px;max-width:380px;width:100%;margin:6px auto 0}
+  .vitrina .cel{width:158px;border-width:6px;border-radius:24px}
+  .vitrina .c1{left:8%}.vitrina .c2{right:8%;top:30px}
+}
+
+/* aviso para quien ya recibió su muestra */
+.aviso{background:var(--am);color:var(--ti)}
+.aviso .wrap{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:center;padding-top:14px;padding-bottom:14px;text-align:center;font-size:16px}
+.aviso b{font-weight:800}
+
+section{padding:72px 0}
+.lead{margin-top:14px;color:var(--mu);max-width:58ch}
+
+/* ejemplos */
+.ej{background:var(--pa)}
+.ejs{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:36px;margin-top:36px}
+.ejs figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:16px}
+.ejs .tel{width:300px;height:600px;border:10px solid var(--ti);border-radius:40px;overflow:hidden;background:#fff;box-shadow:0 24px 48px -24px rgba(0,0,0,.45)}
+.ejs iframe{width:375px;height:750px;border:0;transform:scale(.7467);transform-origin:0 0;display:block}
+.ejs figcaption{text-align:center;max-width:320px;display:flex;flex-direction:column;gap:6px;align-items:center}
+.ejs figcaption b{font-size:19px}.ejs figcaption span{color:var(--mu)}
+.ejs .btn.li{color:var(--az);margin-top:4px}
+.tuyo{margin:40px auto 0;max-width:640px;text-align:center;font-size:19px}
+.tuyo a{color:var(--az);font-weight:800}
 
 /* productos: tres letreros */
-section{padding:72px 0}
-.lead{margin-top:14px;color:var(--mu);max-width:56ch}
 .letreros{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:36px}
 .le{border-radius:16px;padding:26px 24px 24px;position:relative}
 .le h3{font-size:26px;margin-bottom:10px}
@@ -73,16 +127,16 @@ section{padding:72px 0}
 .le.a{background:var(--az);color:#fff}
 .le.r{background:var(--ro);color:#fff}
 .le.w{background:var(--bl);border:3px solid var(--ti)}
-.le .para{font-weight:600;opacity:.9}
+.le .para{font-weight:700}
 
 /* datos */
 .datos{background:var(--ti);color:#fff}
 .datos .lead{color:#b9c1d1}
 .cifras{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px;margin-top:40px}
-.cifra b{display:block;font-family:"Alfa Slab One",serif;font-weight:400;font-size:clamp(54px,9vw,84px);line-height:1;color:#ffd84d}
+.cifra b{display:block;font-family:"Alfa Slab One",serif;font-weight:400;font-size:clamp(54px,9vw,84px);line-height:1;color:var(--am)}
 .cifra p{margin-top:10px;color:#e6eaf2}
-.cifra small{display:block;margin-top:8px;color:#8f99ad;font-size:13px}
-.cifra small a{color:#8f99ad}
+.cifra small{display:block;margin-top:8px;color:#a3adc0;font-size:13px}
+.cifra small a{color:#a3adc0}
 
 /* pasos */
 .pasos{list-style:none;padding:0;margin:36px 0 0;display:grid;gap:14px;counter-reset:p}
@@ -91,67 +145,96 @@ section{padding:72px 0}
 .pasos b{display:block;font-size:19px}
 .pasos span{color:var(--mu)}
 
-/* ejemplo: teléfono */
-.ej{background:var(--pa)}
-.ejg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,320px);gap:40px;align-items:center}
-@media(max-width:760px){.ejg{grid-template-columns:1fr}}
-.tel{border:10px solid var(--ti);border-radius:36px;background:#fff;overflow:hidden;max-width:300px;margin:0 auto;box-shadow:0 20px 40px -20px rgba(0,0,0,.4)}
-.tel .cab{background:#5b1f3a;color:#fff;padding:22px 18px 18px}
-.tel .cab b{font-family:"Alfa Slab One",serif;font-weight:400;font-size:22px;display:block}
-.tel .cab span{font-size:13px;opacity:.85}
-.tel .ab{display:inline-block;margin-top:10px;background:#1f9d55;color:#fff;font-size:12px;font-weight:800;padding:2px 9px;border-radius:99px}
-.tel .it{display:flex;justify-content:space-between;gap:10px;padding:11px 18px;border-bottom:1px solid #eee;font-size:14px}
-.tel .it i{font-style:normal;font-weight:800}
-.tel .ws{margin:14px 18px 18px;background:#1f9d55;color:#fff;text-align:center;border-radius:12px;padding:12px;font-weight:800;font-size:14px}
-.tel .qr{display:flex;gap:10px;align-items:center;padding:0 18px 18px;font-size:12px;color:var(--mu)}
-.tel .qr svg{flex:none}
-.nota-ej{font-size:13px;color:var(--mu);margin-top:12px;text-align:center}
+/* preguntas */
+.faq{background:var(--pa)}
+.faq .lista{margin-top:32px;display:grid;gap:10px;max-width:780px}
+.faq details{background:#fff;border-radius:14px;border:2px solid #e2e6ee}
+.faq details[open]{border-color:var(--az)}
+.faq summary{cursor:pointer;list-style:none;padding:18px 54px 18px 20px;font-weight:800;font-size:18px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-family:"Alfa Slab One",serif;font-size:26px;color:var(--az)}
+.faq details[open] summary::after{content:"–"}
+.faq details p{padding:0 20px 18px;color:var(--mu)}
 
 /* quién */
 .quien{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px}
 @media(max-width:760px){.quien{grid-template-columns:1fr}}
-.quien p+p{margin-top:12px}
 .garantia{border:3px solid var(--ti);border-radius:16px;padding:22px}
 .garantia h3{font-size:22px;margin-bottom:8px}
 .garantia ul{margin:0;padding-left:18px}
 
 /* cierre */
-.cierre{background:var(--az);color:#fff;text-align:left}
+.cierre{background:var(--az);color:#fff}
 .cierre h2{max-width:20ch}
+.cierre .lead{color:#dfe6f6}
 .cierre .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 .cierre .btn.li{color:#fff}
-footer{background:var(--azh);color:#c6d0e6;font-size:14px;padding:22px 0}
+.cierre small{display:block;margin-top:14px;color:#c6d0e6;font-size:14px}
+footer{background:var(--azh);color:#c6d0e6;font-size:14px;padding:22px 0 96px}
+@media(min-width:761px){footer{padding-bottom:22px}}
+
+/* barra fija en el celular */
+.fija{position:fixed;left:0;right:0;bottom:0;z-index:10;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);box-shadow:0 -6px 20px -10px rgba(0,0,0,.3);display:none}
+.fija .btn{width:100%}
+@media(max-width:760px){.fija{display:block}}
 @media(max-width:420px){.top .btn{min-height:42px;padding:8px 14px;font-size:14px}.marca{font-size:17px}}
-.ejs{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:36px;margin-top:36px}
-.ejs figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:16px}
-.ejs .tel{width:300px;height:600px;border:10px solid var(--ti);border-radius:40px;overflow:hidden;background:#fff;box-shadow:0 24px 48px -24px rgba(0,0,0,.45);max-width:none;margin:0}
-.ejs iframe{width:375px;height:750px;border:0;transform:scale(.7467);transform-origin:0 0;display:block}
-.ejs figcaption{text-align:center;max-width:320px;display:flex;flex-direction:column;gap:6px;align-items:center}
-.ejs figcaption b{font-size:19px}.ejs figcaption span{color:var(--mu)}
-.ejs .btn.li{color:var(--az);margin-top:4px}
 </style>
 </head>
 <body>
+<a class="salta" href="#contenido">Saltar al contenido</a>
 <header class="hero">
   <div class="wrap">
     <nav class="top" aria-label="Principal">
-      <a class="marca" href="#"><svg class="iso" viewBox="0 0 150 170" aria-hidden="true"><g fill="none" stroke="#6b7894" stroke-width="5"><path d="M75 12 L38 66 M75 12 L112 66"/><circle cx="75" cy="12" r="9" stroke-width="6"/></g><rect x="8" y="62" width="134" height="102" rx="14" fill="#1a3e8f"/><rect x="16" y="70" width="118" height="86" rx="9" fill="none" stroke="#fff" stroke-width="5"/><text x="70" y="132" text-anchor="middle" font-family="'Alfa Slab One',Georgia,serif" font-size="54" fill="#fff">LD</text><circle class="luz" cx="117" cy="87" r="7" fill="#e03a2f"/></svg>Letrero Digital</a>
+      <a class="marca" href="#" aria-label="Letrero Digital, inicio"><svg class="iso" viewBox="0 0 150 170" aria-hidden="true"><g fill="none" stroke="#6b7894" stroke-width="5"><path d="M75 12 L38 66 M75 12 L112 66"/><circle cx="75" cy="12" r="9" stroke-width="6"/></g><rect x="8" y="62" width="134" height="102" rx="14" fill="#1a3e8f"/><rect x="16" y="70" width="118" height="86" rx="9" fill="none" stroke="#fff" stroke-width="5"/><text x="70" y="132" text-anchor="middle" font-family="'Alfa Slab One',Georgia,serif" font-size="54" fill="#fff">LD</text><circle class="luz" cx="117" cy="87" r="7" fill="#d4352b"/></svg>Letrero Digital</a>
       <a class="btn ro" href="#contacto">Pide tu muestra</a>
     </nav>
     <div class="placa">
       <span class="tor t1"></span><span class="tor t2"></span><span class="tor t3"></span><span class="tor t4"></span>
-      <span class="enc">Abierto · Santiago</span>
-      <h1>Tu negocio, a la vista de quien lo busca.</h1>
-      <p class="sub">Hacemos la página web y la carta digital con QR de tu local, para que te encuentren en Google y te escriban por WhatsApp. Te mostramos una muestra gratis antes de cobrarte un peso.</p>
-      <div class="row">
-        <a class="btn ro" href="#contacto">Quiero mi muestra gratis</a>
-        <a class="btn li" href="#ejemplos">Ver ejemplos</a>
+      <div>
+        <span class="enc">Abierto · Santiago</span>
+        <h1>Tu negocio, a la vista de quien lo busca.</h1>
+        <p class="sub">Hacemos la página web y la carta digital con QR de tu local, para que te encuentren en Google y te escriban por WhatsApp.</p>
+        <div class="row">
+          <a class="btn ro" href="#contacto">Quiero mi muestra gratis</a>
+          <a class="btn li" href="#ejemplos">Ver ejemplos funcionando</a>
+        </div>
+        <ul class="sellos">
+          <li>Muestra gratis antes de pagar</li>
+          <li>Precio cerrado</li>
+          <li>Lista en 7 a 10 días</li>
+          <li>Todo queda a tu nombre</li>
+        </ul>
       </div>
+      <a class="vitrina" href="#ejemplos" aria-label="Ver los ejemplos funcionando">
+        <span class="cel c1"><img src="carta.webp" width="270" height="547" alt="Carta digital de ejemplo con foto de cada plato" fetchpriority="high"></span>
+        <span class="cel c2"><img src="barberia.webp" width="270" height="547" alt="Página de barbería de ejemplo con reserva de hora" loading="lazy"></span>
+        <span class="eti">Tócalos más abajo</span>
+      </a>
     </div>
   </div>
 </header>
 
-<main>
+<div class="aviso"><div class="wrap"><b>¿Ya te mandamos una muestra?</b> <span>Respóndenos por el mismo mensaje y la dejamos lista para ti.</span></div></div>
+
+<main id="contenido">
+<section class="ej" id="ejemplos">
+  <div class="wrap">
+    <h2>Ejemplos funcionando</h2>
+    <p class="lead">Tócalos y prueba como lo haría tu cliente: mira los platos, arma un pedido, reserva una hora. Son negocios inventados, pero así queda lo que te entregamos.</p>
+    <div class="ejs">
+      <figure>
+        <div class="tel"><iframe src="../ejemplos/carta/" title="Ejemplo de carta digital: Picada La Esquina" loading="lazy"></iframe></div>
+        <figcaption><b>Carta digital con QR</b><span>Foto de cada plato, ficha al tocarlo y el pedido armado por WhatsApp.</span><a class="btn li" href="../ejemplos/carta/" target="_blank" rel="noopener">Abrir en pantalla completa</a></figcaption>
+      </figure>
+      <figure>
+        <div class="tel"><iframe src="../ejemplos/barberia/" title="Ejemplo de página de barbería: Barbería El Molde" loading="lazy"></iframe></div>
+        <figcaption><b>Página express para barbería</b><span>Precios claros, galería de cortes y reserva en tres toques.</span><a class="btn li" href="../ejemplos/barberia/" target="_blank" rel="noopener">Abrir en pantalla completa</a></figcaption>
+      </figure>
+    </div>
+    <p class="tuyo">La tuya la hacemos con <b>tu nombre, tus platos o servicios, tu horario y tus reseñas de Google</b>. <a href="#contacto">Pide tu muestra gratis</a></p>
+  </div>
+</section>
+
 <section id="que-hacemos">
   <div class="wrap">
     <h2>Lo que ponemos en tu vitrina de internet</h2>
@@ -160,12 +243,12 @@ footer{background:var(--azh);color:#c6d0e6;font-size:14px;padding:22px 0}
       <article class="le a">
         <h3>Página express</h3>
         <p class="para">Para barberías, estética, talleres y servicios.</p>
-        <ul><li>Tus servicios, horario y mapa</li><li>Botón de WhatsApp o de reservas</li><li>Carga rápida en el celular</li><li>Enlazada a tu ficha de Google</li></ul>
+        <ul><li>Tus servicios con precio, horario y mapa</li><li>Reserva de hora o botón de WhatsApp</li><li>Carga rápida en el celular</li><li>Enlazada a tu ficha de Google</li></ul>
       </article>
       <article class="le r">
         <h3>Carta digital con QR</h3>
         <p class="para">Para restaurantes, picadas y cafés.</p>
-        <ul><li>Tu carta legible en el celular</li><li>QR para las mesas y el mesón</li><li>El menú del día al día</li><li>Visible desde Google Maps</li></ul>
+        <ul><li>Foto y descripción de cada plato</li><li>Pedido armado directo a tu WhatsApp</li><li>QR para las mesas y el mesón</li><li>El menú del día, al día</li></ul>
       </article>
       <article class="le w">
         <h3>Mantención mensual</h3>
@@ -192,26 +275,23 @@ footer{background:var(--azh);color:#c6d0e6;font-size:14px;padding:22px 0}
   <div class="wrap">
     <h2>Cómo trabajamos</h2>
     <ol class="pasos">
-      <li><div><b>Te mandamos una muestra hecha con tu negocio</b><span>Con tu nombre, tus servicios, tu horario y tus reseñas de Google. Gratis.</span></div></li>
+      <li><div><b>Te mandamos una muestra hecha con tu negocio</b><span>Con tu nombre, tus servicios, tu horario y tus reseñas de Google. Gratis y en 48 horas.</span></div></li>
       <li><div><b>Si te gusta, la dejamos lista en 7 a 10 días</b><span>La ajustamos con tus fotos y tus precios. Pagas la mitad al empezar y la otra mitad al entregar.</span></div></li>
       <li><div><b>Queda a tu nombre y la mantenemos al día</b><span>El dominio .cl y los accesos son tuyos. Si quieres, nos encargamos de los cambios cada mes.</span></div></li>
     </ol>
   </div>
 </section>
 
-<section class="ej" id="ejemplos">
+<section class="faq" id="preguntas">
   <div class="wrap">
-    <h2>Ejemplos funcionando</h2>
-    <p class="lead">Tócalos: son páginas reales, hechas con negocios inventados. Así queda lo que te entregamos.</p>
-    <div class="ejs">
-      <figure>
-        <div class="tel"><iframe src="../ejemplos/carta/" title="Ejemplo de carta digital: Picada La Esquina" loading="lazy"></iframe></div>
-        <figcaption><b>Carta digital con QR</b><span>Fotos de cada plato, ficha al tocarlo y pedido armado por WhatsApp.</span><a class="btn li" href="../ejemplos/carta/" target="_blank" rel="noopener">Abrir en pantalla completa</a></figcaption>
-      </figure>
-      <figure>
-        <div class="tel"><iframe src="../ejemplos/barberia/" title="Ejemplo de página de barbería: Barbería El Molde" loading="lazy"></iframe></div>
-        <figcaption><b>Página express para barbería</b><span>Precios claros, galería de cortes y reserva en tres toques.</span><a class="btn li" href="../ejemplos/barberia/" target="_blank" rel="noopener">Abrir en pantalla completa</a></figcaption>
-      </figure>
+    <h2>Lo que nos preguntan antes de partir</h2>
+    <div class="lista">
+      <details><summary>¿Cuánto cuesta?</summary><p>Depende de si necesitas carta, página o las dos. Junto con tu muestra te damos un precio cerrado, por escrito, antes de que decidas nada. No hay costos escondidos ni cobros por sorpresa.</p></details>
+      <details><summary>¿Cómo pago?</summary><p>La mitad al aceptar y la otra mitad al entregar, con un link de pago de Mercado Pago. Si prefieres cuotas, también se puede.</p></details>
+      <details><summary>Ya tengo Instagram, ¿para qué quiero una página?</summary><p>Instagram sirve para mostrar, pero quien te busca en Google quiere ver rápido tu carta o tus precios, tu horario y un botón para escribirte. Una página propia te da eso, la enlazas en tu ficha de Google Maps y en tu Instagram, y no depende de que una aplicación cambie sus reglas.</p></details>
+      <details><summary>No sé nada de computación, ¿lo voy a poder usar?</summary><p>Sí. Nosotros la dejamos funcionando y, si tomas la mantención, los cambios nos los pides por WhatsApp o correo y los hacemos nosotros.</p></details>
+      <details><summary>¿De quién es la página?</summary><p>Tuya. El dominio .cl se registra a tu nombre y RUT en NIC Chile, y te entregamos todos los accesos. Si un día quieres irte, te la llevas.</p></details>
+      <details><summary>¿Y si la muestra no me gusta?</summary><p>No pasa nada y no nos debes nada. Si te gusta a medias, dinos qué cambiarías y la ajustamos antes de que pagues.</p></details>
     </div>
   </div>
 </section>
@@ -233,13 +313,15 @@ footer{background:var(--azh);color:#c6d0e6;font-size:14px;padding:22px 0}
 <section class="cierre" id="contacto">
   <div class="wrap">
     <h2>¿Quieres ver cómo quedaría tu negocio?</h2>
-    <p class="lead" style="color:#dfe6f6">Mándanos el nombre de tu local y te enviamos la muestra en 48 horas.</p>
+    <p class="lead">Mándanos el nombre de tu local (o el link de tu ficha de Google) y te enviamos la muestra en 48 horas, gratis.</p>
     <div class="row">
-      <a class="btn ro" href="mailto:letrerodigital.cl@gmail.com?subject=Quiero%20mi%20muestra">Escribir un correo</a>
+      <a class="btn ro" href="mailto:letrerodigital.cl@gmail.com?subject=Quiero%20mi%20muestra%20gratis&amp;body=Hola%2C%20mi%20negocio%20es%3A%20">Pedir mi muestra por correo</a>
     </div>
+    <small>letrerodigital.cl@gmail.com</small>
   </div>
 </section>
 </main>
 <footer><div class="wrap">Letrero Digital · Páginas web y cartas QR · Santiago de Chile</div></footer>
+<div class="fija"><a class="btn ro" href="#contacto">Quiero mi muestra gratis</a></div>
 </body>
 </html>
