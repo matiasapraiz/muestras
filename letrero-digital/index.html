@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Letrero Digital · Páginas web y cartas QR para negocios de barrio</title>
+<meta name="description" content="Hacemos la página web y la carta digital con QR de tu negocio para que te encuentren en Google y te escriban por WhatsApp. Santiago de Chile.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Letrero Digital · Tu negocio, a la vista en Google">
+<meta property="og:description" content="Páginas web, cartas con QR y mantención mensual para negocios de barrio en Santiago.">
+<meta property="og:image" content="https://matiasapraiz.github.io/muestras/letrero-digital/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Public+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* IDEA: el letrero esmaltado del almacén de barrio (azul, borde blanco, tornillos) llevado a internet.
+   COLOR: esmalte #1a3e8f, esmalte hondo #0f2a66, blanco, papel #f2f4f8, rojo letrero #e03a2f, tinta #121722
+   TIPO: Alfa Slab One (letrero pintado) + Public Sans (texto) */
+:root{--az:#1a3e8f;--azh:#0f2a66;--bl:#fff;--pa:#f2f4f8;--ro:#e03a2f;--ti:#121722;--mu:#4a5468}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;font:17px/1.6 "Public Sans",system-ui,sans-serif;color:var(--ti);background:var(--bl)}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:"Alfa Slab One",Georgia,serif;font-weight:400;line-height:1.08;margin:0;letter-spacing:.005em}
+h2{font-size:clamp(30px,5vw,46px);max-width:18ch}
+p{margin:0}
+:focus-visible{outline:3px solid var(--ro);outline-offset:3px}
+
+/* barra */
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Alfa Slab One",serif;font-size:20px;color:var(--az)}
+.chapa{width:38px;height:26px;border-radius:5px;background:var(--az);box-shadow:inset 0 0 0 2px var(--az),inset 0 0 0 4px #fff;position:relative}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 20px;border-radius:999px;font-weight:800;text-decoration:none;font-size:16px;border:2px solid transparent}
+.btn.ro{background:var(--ro);color:#fff}
+.btn.li{border-color:currentColor}
+
+/* hero: la placa */
+.hero{background:var(--pa);padding:28px 0 64px}
+.placa{position:relative;background:var(--az);color:#fff;border-radius:22px;padding:clamp(28px,6vw,64px);box-shadow:0 2px 0 var(--azh),0 18px 40px -18px rgba(15,42,102,.55);isolation:isolate}
+.placa::before{content:"";position:absolute;inset:12px;border:3px solid #fff;border-radius:14px;z-index:-1}
+.tor{position:absolute;width:12px;height:12px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff,#b9c3d8 60%,#7d8aa6);box-shadow:inset 0 0 0 1px rgba(0,0,0,.2)}
+.tor::after{content:"";position:absolute;left:2px;right:2px;top:5px;height:2px;background:#6b7894;transform:rotate(35deg)}
+.t1{top:22px;left:22px}.t2{top:22px;right:22px}.t3{bottom:22px;left:22px}.t4{bottom:22px;right:22px}
+.placa h1{font-size:clamp(40px,8.4vw,92px);max-width:13ch}
+.placa p.sub{margin-top:18px;font-size:clamp(17px,2.2vw,21px);max-width:44ch;color:#dfe6f6}
+.placa .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.placa .btn.li{color:#fff}
+.enc{display:inline-block;margin-bottom:22px;background:var(--ro);color:#fff;font-weight:800;font-size:14px;padding:5px 12px;border-radius:6px;transform:rotate(-2deg)}
+@media (prefers-reduced-motion:no-preference){
+  .enc{animation:prende 1.6s steps(1) .4s both}
+  @keyframes prende{0%{opacity:.15}20%{opacity:1}28%{opacity:.3}36%{opacity:1}}
+}
+
+/* productos: tres letreros */
+section{padding:72px 0}
+.lead{margin-top:14px;color:var(--mu);max-width:56ch}
+.letreros{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:36px}
+.le{border-radius:16px;padding:26px 24px 24px;position:relative}
+.le h3{font-size:26px;margin-bottom:10px}
+.le ul{margin:14px 0 0;padding-left:18px}
+.le li{margin:4px 0}
+.le.a{background:var(--az);color:#fff}
+.le.r{background:var(--ro);color:#fff}
+.le.w{background:var(--bl);border:3px solid var(--ti)}
+.le .para{font-weight:600;opacity:.9}
+
+/* datos */
+.datos{background:var(--ti);color:#fff}
+.datos .lead{color:#b9c1d1}
+.cifras{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px;margin-top:40px}
+.cifra b{display:block;font-family:"Alfa Slab One",serif;font-weight:400;font-size:clamp(54px,9vw,84px);line-height:1;color:#ffd84d}
+.cifra p{margin-top:10px;color:#e6eaf2}
+.cifra small{display:block;margin-top:8px;color:#8f99ad;font-size:13px}
+.cifra small a{color:#8f99ad}
+
+/* pasos */
+.pasos{list-style:none;padding:0;margin:36px 0 0;display:grid;gap:14px;counter-reset:p}
+.pasos li{counter-increment:p;display:grid;grid-template-columns:56px 1fr;gap:16px;align-items:start;padding:18px 0;border-top:2px solid var(--pa)}
+.pasos li::before{content:counter(p);font-family:"Alfa Slab One",serif;font-size:30px;width:48px;height:48px;border-radius:12px;background:var(--pa);color:var(--az);display:grid;place-items:center}
+.pasos b{display:block;font-size:19px}
+.pasos span{color:var(--mu)}
+
+/* ejemplo: teléfono */
+.ej{background:var(--pa)}
+.ejg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,320px);gap:40px;align-items:center}
+@media(max-width:760px){.ejg{grid-template-columns:1fr}}
+.tel{border:10px solid var(--ti);border-radius:36px;background:#fff;overflow:hidden;max-width:300px;margin:0 auto;box-shadow:0 20px 40px -20px rgba(0,0,0,.4)}
+.tel .cab{background:#5b1f3a;color:#fff;padding:22px 18px 18px}
+.tel .cab b{font-family:"Alfa Slab One",serif;font-weight:400;font-size:22px;display:block}
+.tel .cab span{font-size:13px;opacity:.85}
+.tel .ab{display:inline-block;margin-top:10px;background:#1f9d55;color:#fff;font-size:12px;font-weight:800;padding:2px 9px;border-radius:99px}
+.tel .it{display:flex;justify-content:space-between;gap:10px;padding:11px 18px;border-bottom:1px solid #eee;font-size:14px}
+.tel .it i{font-style:normal;font-weight:800}
+.tel .ws{margin:14px 18px 18px;background:#1f9d55;color:#fff;text-align:center;border-radius:12px;padding:12px;font-weight:800;font-size:14px}
+.tel .qr{display:flex;gap:10px;align-items:center;padding:0 18px 18px;font-size:12px;color:var(--mu)}
+.tel .qr svg{flex:none}
+.nota-ej{font-size:13px;color:var(--mu);margin-top:12px;text-align:center}
+
+/* quién */
+.quien{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px}
+@media(max-width:760px){.quien{grid-template-columns:1fr}}
+.quien p+p{margin-top:12px}
+.garantia{border:3px solid var(--ti);border-radius:16px;padding:22px}
+.garantia h3{font-size:22px;margin-bottom:8px}
+.garantia ul{margin:0;padding-left:18px}
+
+/* cierre */
+.cierre{background:var(--az);color:#fff;text-align:left}
+.cierre h2{max-width:20ch}
+.cierre .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.cierre .btn.li{color:#fff}
+footer{background:var(--azh);color:#c6d0e6;font-size:14px;padding:22px 0}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <nav class="top" aria-label="Principal">
+      <a class="marca" href="#"><span class="chapa" aria-hidden="true"></span>Letrero Digital</a>
+      <a class="btn ro" href="#contacto">Pide tu muestra</a>
+    </nav>
+    <div class="placa">
+      <span class="tor t1"></span><span class="tor t2"></span><span class="tor t3"></span><span class="tor t4"></span>
+      <span class="enc">Abierto · Santiago</span>
+      <h1>Tu negocio, a la vista de quien lo busca.</h1>
+      <p class="sub">Hacemos la página web y la carta digital con QR de tu local, para que te encuentren en Google y te escriban por WhatsApp. Te mostramos una muestra gratis antes de cobrarte un peso.</p>
+      <div class="row">
+        <a class="btn ro" href="#contacto">Quiero mi muestra gratis</a>
+        <a class="btn li" href="#que-hacemos">Ver qué hacemos</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="que-hacemos">
+  <div class="wrap">
+    <h2>Lo que ponemos en tu vitrina de internet</h2>
+    <p class="lead">Cosas simples que hacen que un cliente pase de mirarte en Google a escribirte.</p>
+    <div class="letreros">
+      <article class="le a">
+        <h3>Página express</h3>
+        <p class="para">Para barberías, estética, talleres y servicios.</p>
+        <ul><li>Tus servicios, horario y mapa</li><li>Botón de WhatsApp o de reservas</li><li>Carga rápida en el celular</li><li>Enlazada a tu ficha de Google</li></ul>
+      </article>
+      <article class="le r">
+        <h3>Carta digital con QR</h3>
+        <p class="para">Para restaurantes, picadas y cafés.</p>
+        <ul><li>Tu carta legible en el celular</li><li>QR para las mesas y el mesón</li><li>El menú del día al día</li><li>Visible desde Google Maps</li></ul>
+      </article>
+      <article class="le w">
+        <h3>Mantención mensual</h3>
+        <p class="para">Para que nunca quede desactualizada.</p>
+        <ul><li>Cambios de precios y platos</li><li>Respaldo y revisión de velocidad</li><li>Un resumen cada mes</li><li>Hablas siempre con la misma persona</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="datos">
+  <div class="wrap">
+    <h2>Por qué una página lenta te cuesta clientes</h2>
+    <p class="lead">Casi todos buscan desde el celular. Si tu página no abre rápido, el cliente vuelve atrás y entra a la de tu competencia.</p>
+    <div class="cifras">
+      <div class="cifra"><b>53%</b><p>de las visitas desde el celular se van si la página tarda más de 3 segundos en cargar.</p><small>Fuente: <a href="https://blog.google/products/admanager/the-need-for-mobile-speed/" rel="noopener" target="_blank">Google, 2016</a></small></div>
+      <div class="cifra"><b>+8%</b><p>más compras en tiendas online cuando su sitio en el celular carga apenas una décima de segundo más rápido.</p><small>Fuente: <a href="https://web.dev/case-studies/milliseconds-make-millions" rel="noopener" target="_blank">Deloitte para Google, 2020</a></small></div>
+      <div class="cifra"><b>0 $</b><p>te cuesta ver cómo quedaría tu página: la muestra la hacemos con los datos públicos de tu negocio.</p><small>Si no te gusta, no nos debes nada.</small></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Cómo trabajamos</h2>
+    <ol class="pasos">
+      <li><div><b>Te mandamos una muestra hecha con tu negocio</b><span>Con tu nombre, tus servicios, tu horario y tus reseñas de Google. Gratis.</span></div></li>
+      <li><div><b>Si te gusta, la dejamos lista en 7 a 10 días</b><span>La ajustamos con tus fotos y tus precios. Pagas la mitad al empezar y la otra mitad al entregar.</span></div></li>
+      <li><div><b>Queda a tu nombre y la mantenemos al día</b><span>El dominio .cl y los accesos son tuyos. Si quieres, nos encargamos de los cambios cada mes.</span></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="ej">
+  <div class="wrap ejg">
+    <div>
+      <h2>Así se ve una carta digital</h2>
+      <p class="lead">El cliente escanea el QR de la mesa o te encuentra en Google, ve la carta al tiro y te escribe con un toque. Nada de bajar PDFs ni hacer zoom a una foto.</p>
+    </div>
+    <div>
+      <div class="tel" role="img" aria-label="Ejemplo de carta digital en un celular">
+        <div class="cab"><b>Picada La Esquina</b><span>Comida casera · Maipú</span><br><span class="ab">Abierto ahora</span></div>
+        <div class="it"><span>Cazuela de vacuno</span><i>$5.900</i></div>
+        <div class="it"><span>Porotos con riendas</span><i>$5.500</i></div>
+        <div class="it"><span>Pastel de choclo</span><i>$6.900</i></div>
+        <div class="it"><span>Menú del día + jugo</span><i>$4.900</i></div>
+        <div class="ws">Pedir por WhatsApp</div>
+        <div class="qr"><svg width="38" height="38" viewBox="0 0 7 7" aria-hidden="true"><path fill="#121722" d="M0 0h3v3H0zM4 0h3v3H4zM0 4h3v3H0zM4 4h1v1H4zM6 4h1v1H6zM5 5h1v1H5zM4 6h1v1H4zM6 6h1v1H6z"/><path fill="#fff" d="M.6.6h1.8v1.8H.6zM4.6.6h1.8v1.8H4.6zM.6 4.6h1.8v1.8H.6z"/><path fill="#121722" d="M1 1h1v1H1zM5 1h1v1H5zM1 5h1v1H1z"/></svg>Escanea en la mesa</div>
+      </div>
+      <p class="nota-ej">Ejemplo con un negocio inventado.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap quien">
+    <div>
+      <h2>Quién está detrás</h2>
+      <p class="lead">Letrero Digital es un estudio chico de Santiago. Soy Matías y hablas directo conmigo: sin call center, sin contratos eternos, sin letra chica.</p>
+      <p class="lead">Trabajamos con negocios de barrio que ya tienen clientes contentos (lo dicen sus reseñas) pero que en internet casi no aparecen.</p>
+    </div>
+    <div class="garantia">
+      <h3>Lo que te prometemos</h3>
+      <ul><li>Ves tu muestra antes de pagar.</li><li>Precio cerrado, sin sorpresas.</li><li>Todo queda a tu nombre.</li><li>Si un mes no quieres mantención, no pasa nada.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="cierre" id="contacto">
+  <div class="wrap">
+    <h2>¿Quieres ver cómo quedaría tu negocio?</h2>
+    <p class="lead" style="color:#dfe6f6">Mándanos el nombre de tu local y te enviamos la muestra en 48 horas.</p>
+    <div class="row">
+      <a class="btn ro" href="mailto:letrerodigital.cl@gmail.com?subject=Quiero%20mi%20muestra">Escribir un correo</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">Letrero Digital · Páginas web y cartas QR · Santiago de Chile</div></footer>
+</body>
+</html>
