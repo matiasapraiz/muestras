@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Restorant el Castillo · Comida casera en Apoquindo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Work+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* Plan: la pizarra del menú colgada en la entrada de una picada. Verde pizarra, tiza blanca y amarilla, marco de madera.
+   Tipo: Kalam para lo escrito con tiza, Work Sans para lo práctico. El gesto: la pizarra de la semana es el hero. */
+:root{--piz:#1f3a2e;--piz2:#284a3b;--tiza:#f4f1e8;--amar:#ffd84d;--mad:#8a5a33;--tinta:#16211b;--fondo:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fondo);color:var(--tinta);font:17px/1.6 "Work Sans",system-ui,sans-serif}
+.aviso{background:var(--amar);color:var(--tinta);font-size:14px;text-align:center;padding:8px 14px;font-weight:600}
+.top{max-width:1080px;margin:0 auto;padding:28px 20px 8px}
+h1{font-weight:800;font-size:clamp(36px,7vw,60px);line-height:1.02;margin:0;text-wrap:balance}
+.sub{font-size:19px;margin:10px 0 0;max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 20px;border-radius:10px;font-weight:700;text-decoration:none}
+.btn.wa{background:#25d366;color:#08311a}
+.btn.sec{border:2px solid var(--tinta);color:var(--tinta)}
+.btn:focus-visible{outline:3px solid var(--piz);outline-offset:3px}
+.marco{max-width:1080px;margin:10px auto 0;padding:0 20px}
+.pizarra{background:radial-gradient(circle at 30% 20%,var(--piz2),var(--piz) 70%);color:var(--tiza);border:14px solid var(--mad);border-radius:6px;padding:26px 22px;font-family:Kalam,cursive;box-shadow:inset 0 0 40px rgba(0,0,0,.35)}
+.pizarra h2{font-family:Kalam,cursive;font-weight:700;font-size:clamp(30px,6vw,44px);margin:0 0 6px;color:var(--amar);line-height:1.1}
+.pizarra .lead{font-size:20px;margin:0 0 18px;opacity:.9}
+.platos{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+@media(min-width:760px){.platos{grid-template-columns:1fr 1fr}}
+.platos li{font-size:24px;line-height:1.25;border-bottom:2px dashed rgba(244,241,232,.25);padding-bottom:10px}
+.platos li span{display:block;font-size:18px;color:var(--amar)}
+main{max-width:1080px;margin:0 auto;padding:36px 20px}
+h3{font-weight:800;font-size:28px;margin:0 0 12px}
+.dos{display:grid;gap:32px}
+@media(min-width:760px){.dos{grid-template-columns:1fr 1fr}}
+table{width:100%;border-collapse:collapse}
+td{padding:8px 0;border-bottom:1px solid #e3e7e4}
+td:last-child{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+blockquote{margin:0 0 16px;padding-left:14px;border-left:4px solid var(--amar);font-size:18px}
+blockquote footer{font-size:14px;color:#56635b}
+.pie{background:var(--piz);color:var(--tiza);text-align:center;padding:22px;font-size:14px}
+</style>
+</head>
+<body>
+<div class="aviso">Propuesta de diseño para Restorant el Castillo · no es su sitio oficial</div>
+<header class="top">
+  <h1>Restorant el Castillo</h1>
+  <p class="sub">Comida 100 % casera en Av. Apoquindo 7092: porciones generosas, platos frescos y precios de picada. ★ 4,5 en Google con 531 reseñas.</p>
+  <div class="cta">
+    <a class="btn wa" href="https://wa.me/56950363284?text=Hola%2C%20%C2%BFqu%C3%A9%20hay%20de%20almuerzo%20hoy%3F">¿Qué hay hoy? Pregunta por WhatsApp</a>
+    <a class="btn sec" href="https://www.google.com/maps/search/?api=1&query=Restorant+el+Castillo+Av.+Apoquindo+7092">Cómo llegar</a>
+  </div>
+</header>
+<div class="marco">
+  <section class="pizarra" aria-labelledby="hoy">
+    <h2 id="hoy">En la pizarra</h2>
+    <p class="lead">Los platos que más destacan sus clientes</p>
+    <ul class="platos">
+      <li>Guatitas a la jardinera<span>los viernes</span></li>
+      <li>Pescado frito<span>con su guarnición</span></li>
+      <li>Caldito casero<span>del día</span></li>
+      <li>Pollo con guarnición<span>a elección</span></li>
+      <li>Pastas<span>del día</span></li>
+      <li>Y más platos caseros<span>pregunta el menú del día</span></li>
+    </ul>
+  </section>
+</div>
+<main>
+  <div class="dos">
+    <section>
+      <h3>Horario</h3>
+      <table>
+        <tr><td>Lunes a viernes</td><td>12:00 a 21:00</td></tr>
+        <tr><td>Sábado</td><td>12:00 a 16:30</td></tr>
+        <tr><td>Domingo</td><td>Cerrado</td></tr>
+      </table>
+      <p style="font-size:14px;color:#56635b">Horario según Google Maps. En feriados puede cambiar.</p>
+      <h3 style="margin-top:28px">Dónde estamos</h3>
+      <p>Av. Apoquindo 7092, Las Condes.<br>WhatsApp: <strong>+56 9 5036 3284</strong></p>
+      <a class="btn sec" href="https://www.instagram.com/el.castillo.restaurante/">Ver Instagram</a>
+    </section>
+    <section>
+      <h3>Lo que dicen sus clientes</h3>
+      <blockquote>«Un lugar de comida muy rica, 100 % casera, ya van en la cuarta generación familiar.»<footer>Reseña en Google</footer></blockquote>
+      <blockquote>«Alta rotación, comida fresca, plato abundante, muy buen precio.»<footer>Reseña en Google</footer></blockquote>
+      <blockquote>«Por años fue mi picada favorita, sobre todo por las guatitas a la jardinera de los días viernes.»<footer>Reseña en Google</footer></blockquote>
+    </section>
+  </div>
+</main>
+<footer class="pie">Restorant el Castillo · Av. Apoquindo 7092, Las Condes</footer>
+</body>
+</html>

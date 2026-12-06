@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Quick Lunch Alemán · Sándwiches en Apoquindo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* Plan: fuente de soda santiaguina. Mostaza, kétchup, palta y azulejo blanco.
+   Tipo: Archivo Black grande como letrero de mesón + Archivo. El gesto: un sándwich gigante en capas, cada capa es un ingrediente. */
+:root{--mostaza:#f2b705;--ketchup:#c8202f;--palta:#7aa33b;--azulejo:#ffffff;--tinta:#1a1410;--pan:#e0a458}
+*{box-sizing:border-box}
+body{margin:0;background:var(--azulejo);color:var(--tinta);font:17px/1.55 Archivo,system-ui,sans-serif}
+.aviso{background:var(--tinta);color:#fff;font-size:14px;text-align:center;padding:8px 14px}
+.hero{background:var(--mostaza);padding:30px 20px;overflow:hidden}
+.in{max-width:1080px;margin:0 auto;display:grid;gap:22px;align-items:center}
+@media(min-width:820px){.in{grid-template-columns:1.1fr 1fr}}
+h1{font-family:"Archivo Black",sans-serif;font-size:clamp(42px,9vw,84px);line-height:.95;margin:0;text-wrap:balance}
+.hero p{font-size:20px;margin:14px 0 0;max-width:26em}
+.abierto{display:inline-block;margin-top:16px;background:var(--tinta);color:var(--mostaza);font-weight:600;padding:8px 14px;border-radius:8px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:10px 22px;border-radius:12px;font-weight:600;font-size:18px;text-decoration:none}
+.btn.call{background:var(--ketchup);color:#fff}
+.btn.sec{background:#fff;color:var(--tinta)}
+.btn:focus-visible{outline:3px solid var(--tinta);outline-offset:3px}
+svg{width:100%;height:auto;display:block}
+main{max-width:1080px;margin:0 auto;padding:40px 20px}
+h2{font-family:"Archivo Black",sans-serif;font-size:clamp(28px,5vw,40px);line-height:1.05;margin:0 0 16px}
+.carta{display:grid;gap:12px}
+@media(min-width:720px){.carta{grid-template-columns:repeat(3,1fr)}}
+.item{border:3px solid var(--tinta);border-radius:14px;padding:16px}
+.item h3{margin:0 0 4px;font-size:22px}
+.item p{margin:0;color:#4a4038}
+.franja{background:repeating-linear-gradient(90deg,var(--ketchup) 0 40px,#fff 40px 80px);height:14px}
+.dos{display:grid;gap:32px;margin-top:40px}
+@media(min-width:760px){.dos{grid-template-columns:1fr 1fr}}
+blockquote{margin:0 0 16px;font-size:18px}
+blockquote footer{font-size:14px;color:#6b5f55}
+.pie{background:var(--tinta);color:#f6e7c0;text-align:center;padding:22px;font-size:14px}
+</style>
+</head>
+<body>
+<div class="aviso">Propuesta de diseño para Quick Lunch Alemán · no es su sitio oficial</div>
+<header class="hero">
+  <div class="in">
+    <div>
+      <h1>Quick Lunch Alemán</h1>
+      <p>Churrascos, completos y hot dogs grandes, con pan e ingredientes frescos. En Av. Apoquindo 6240.</p>
+      <span class="abierto">Todos los días de 12:30 a 00:00 · ★ 4,4 con 2.843 reseñas</span>
+      <div class="cta">
+        <a class="btn call" href="tel:+56229839241">Llamar · 22 983 9241</a>
+        <a class="btn sec" href="https://www.google.com/maps/search/?api=1&query=Quick+Lunch+Aleman+Av.+Apoquindo+6240">Cómo llegar</a>
+      </div>
+    </div>
+    <svg viewBox="0 0 460 300" role="img" aria-label="Dibujo de un churrasco gigante con sus capas">
+      <ellipse cx="230" cy="80" rx="200" ry="62" fill="#e0a458"/>
+      <ellipse cx="230" cy="70" rx="185" ry="48" fill="#eab774"/>
+      <g fill="#f8e7c4"><ellipse cx="170" cy="58" rx="9" ry="4"/><ellipse cx="230" cy="48" rx="9" ry="4"/><ellipse cx="290" cy="60" rx="9" ry="4"/><ellipse cx="200" cy="80" rx="9" ry="4"/><ellipse cx="265" cy="84" rx="9" ry="4"/></g>
+      <path d="M40 125 Q80 108 120 125 T200 125 T280 125 T360 125 T430 125 L430 140 L40 140Z" fill="#7aa33b"/>
+      <rect x="38" y="138" width="384" height="22" rx="8" fill="#c8202f"/>
+      <rect x="34" y="158" width="392" height="34" rx="12" fill="#6b3a1e"/>
+      <path d="M40 192 Q90 210 140 192 T240 192 T340 192 T425 192 L425 204 L40 204Z" fill="#f6f0dc"/>
+      <path d="M36 200 L424 200 L420 222 Q230 262 40 222Z" fill="#e0a458"/>
+      <ellipse cx="230" cy="270" rx="170" ry="14" fill="rgba(0,0,0,.12)"/>
+    </svg>
+  </div>
+</header>
+<div class="franja" aria-hidden="true"></div>
+<main>
+  <h2>Lo que se pide en el mesón</h2>
+  <div class="carta">
+    <div class="item"><h3>Churrasco</h3><p>El favorito de sus clientes, «una experiencia de sabor».</p></div>
+    <div class="item"><h3>Completos y hot dogs</h3><p>«Exageradamente grandes y deliciosos.»</p></div>
+    <div class="item"><h3>Sándwiches</h3><p>Pan e ingredientes frescos, porciones muy buenas.</p></div>
+  </div>
+  <p style="font-size:14px;color:#6b5f55">La carta completa con precios se agrega con los datos del local.</p>
+  <div class="dos">
+    <section>
+      <h2>Horario</h2>
+      <p style="font-size:20px">Lunes a domingo<br><strong>12:30 a 00:00</strong></p>
+      <p style="font-size:14px;color:#6b5f55">Horario según Google Maps. En feriados puede cambiar.</p>
+      <p>Av. Apoquindo 6240, Las Condes<br>Teléfono: <strong>22 983 9241</strong></p>
+    </section>
+    <section>
+      <h2>Reseñas</h2>
+      <blockquote>«Exageradamente grandes y deliciosos los sándwiches y hot dogs, muy rico y bien atendidos; el pan y los ingredientes, todo fresquito y bueno.»<footer>Reseña en Google</footer></blockquote>
+      <blockquote>«Los sándwiches son realmente exquisitos. Cuando pides un churrasco es realmente una experiencia de sabor.»<footer>Reseña en Google</footer></blockquote>
+    </section>
+  </div>
+</main>
+<footer class="pie">Quick Lunch Alemán · Av. Apoquindo 6240, Las Condes</footer>
+</body>
+</html>
