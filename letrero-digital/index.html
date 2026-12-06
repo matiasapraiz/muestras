@@ -20,7 +20,7 @@
 <link rel="preload" href="fonts/public.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="carta.webp" as="image" fetchpriority="high">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"Letrero Digital","description":"Páginas web, cartas digitales con QR y mantención mensual para negocios de barrio.","areaServed":{"@type":"City","name":"Santiago, Chile"},"email":"letrerodigital.cl@gmail.com","image":"https://matiasapraiz.github.io/muestras/letrero-digital/og.png","logo":"https://matiasapraiz.github.io/muestras/letrero-digital/isotipo.png"}
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Letrero Digital","description":"Páginas web, cartas digitales con QR y mantención mensual para negocios de barrio.","areaServed":{"@type":"City","name":"Santiago, Chile"},"email":"letrerodigital.cl@gmail.com","telephone":"+56982849292","image":"https://matiasapraiz.github.io/muestras/letrero-digital/og.png","logo":"https://matiasapraiz.github.io/muestras/letrero-digital/isotipo.png"}
 </script>
 <style>
 /* IDEA: el letrero esmaltado del almacén de barrio (azul, borde blanco, tornillos) llevado a internet.
@@ -61,6 +61,7 @@ p{margin:0}
 .btn:active{transform:scale(.97)}
 .btn.ro{background:var(--ro);color:#fff}
 .btn.li{border-color:currentColor}
+.btn.wa{background:#1a7f43;color:#fff}
 
 /* hero: la placa + los teléfonos */
 .hero{background:var(--pa);padding:20px 0 56px}
@@ -195,7 +196,7 @@ footer{background:var(--azh);color:#c6d0e6;font-size:14px;padding:22px 0 96px}
         <h1>Tu negocio, a la vista de quien lo busca.</h1>
         <p class="sub">Hacemos la página web y la carta digital con QR de tu local, para que te encuentren en Google y te escriban por WhatsApp.</p>
         <div class="row">
-          <a class="btn ro" href="#contacto">Quiero mi muestra gratis</a>
+          <a class="btn ro" href="https://wa.me/56982849292?text=Hola%20Mat%C3%ADas%2C%20quiero%20mi%20muestra%20gratis.%20Mi%20negocio%20es%3A%20" target="_blank" rel="noopener">Pedir mi muestra por WhatsApp</a>
           <a class="btn li" href="#ejemplos">Ver ejemplos funcionando</a>
         </div>
         <ul class="sellos">
@@ -289,7 +290,7 @@ footer{background:var(--azh);color:#c6d0e6;font-size:14px;padding:22px 0 96px}
       <details><summary>¿Cuánto cuesta?</summary><p>Depende de si necesitas carta, página o las dos. Junto con tu muestra te damos un precio cerrado, por escrito, antes de que decidas nada. No hay costos escondidos ni cobros por sorpresa.</p></details>
       <details><summary>¿Cómo pago?</summary><p>La mitad al aceptar y la otra mitad al entregar, con un link de pago de Mercado Pago. Si prefieres cuotas, también se puede.</p></details>
       <details><summary>Ya tengo Instagram, ¿para qué quiero una página?</summary><p>Instagram sirve para mostrar, pero quien te busca en Google quiere ver rápido tu carta o tus precios, tu horario y un botón para escribirte. Una página propia te da eso, la enlazas en tu ficha de Google Maps y en tu Instagram, y no depende de que una aplicación cambie sus reglas.</p></details>
-      <details><summary>No sé nada de computación, ¿lo voy a poder usar?</summary><p>Sí. Nosotros la dejamos funcionando y, si tomas la mantención, los cambios nos los pides por WhatsApp o correo y los hacemos nosotros.</p></details>
+      <details><summary>No sé nada de computación, ¿lo voy a poder usar?</summary><p>Sí. Nosotros la dejamos funcionando y, si tomas la mantención, los cambios nos los pides por WhatsApp y los hacemos nosotros.</p></details>
       <details><summary>¿De quién es la página?</summary><p>Tuya. El dominio .cl se registra a tu nombre y RUT en NIC Chile, y te entregamos todos los accesos. Si un día quieres irte, te la llevas.</p></details>
       <details><summary>¿Y si la muestra no me gusta?</summary><p>No pasa nada y no nos debes nada. Si te gusta a medias, dinos qué cambiarías y la ajustamos antes de que pagues.</p></details>
     </div>
@@ -313,15 +314,16 @@ footer{background:var(--azh);color:#c6d0e6;font-size:14px;padding:22px 0 96px}
 <section class="cierre" id="contacto">
   <div class="wrap">
     <h2>¿Quieres ver cómo quedaría tu negocio?</h2>
-    <p class="lead">Mándanos el nombre de tu local (o el link de tu ficha de Google) y te enviamos la muestra en 48 horas, gratis.</p>
+    <p class="lead">Escríbeme el nombre de tu local (o el link de tu ficha de Google) y te envío la muestra en 48 horas, gratis.</p>
     <div class="row">
-      <a class="btn ro" href="mailto:letrerodigital.cl@gmail.com?subject=Quiero%20mi%20muestra%20gratis&amp;body=Hola%2C%20mi%20negocio%20es%3A%20">Pedir mi muestra por correo</a>
+      <a class="btn wa" href="https://wa.me/56982849292?text=Hola%20Mat%C3%ADas%2C%20quiero%20mi%20muestra%20gratis.%20Mi%20negocio%20es%3A%20" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.2 1.3z"/></svg>Escribir por WhatsApp</a>
+      <a class="btn li" href="mailto:letrerodigital.cl@gmail.com?subject=Quiero%20mi%20muestra%20gratis&amp;body=Hola%2C%20mi%20negocio%20es%3A%20">O por correo</a>
     </div>
-    <small>letrerodigital.cl@gmail.com</small>
+    <small>WhatsApp +56 9 8284 9292 · letrerodigital.cl@gmail.com</small>
   </div>
 </section>
 </main>
 <footer><div class="wrap">Letrero Digital · Páginas web y cartas QR · Santiago de Chile</div></footer>
-<div class="fija"><a class="btn ro" href="#contacto">Quiero mi muestra gratis</a></div>
+<div class="fija"><a class="btn wa" href="https://wa.me/56982849292?text=Hola%20Mat%C3%ADas%2C%20quiero%20mi%20muestra%20gratis.%20Mi%20negocio%20es%3A%20" target="_blank" rel="noopener">Pedir mi muestra por WhatsApp</a></div>
 </body>
 </html>
