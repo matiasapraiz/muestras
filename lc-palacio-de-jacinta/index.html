@@ -102,8 +102,8 @@ nav.cat a.on{background:var(--marca);color:var(--txm)}
 .add{margin-top:16px;width:100%}
 .ped[hidden]{display:none}
 @keyframes acerca{from{transform:scale(1.12)}to{transform:scale(1)}}
-@keyframes pum{from{transform:scale(0) rotate(-20deg)}to{transform:none}}
-@keyframes sube{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes pum{from{transform:scale(.7) rotate(-14deg)}to{transform:none}}
+@keyframes sube{from{transform:translateY(22px)}to{transform:none}}
 @keyframes corre{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @keyframes late{50%{opacity:.3}}
 @media (prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
@@ -115,7 +115,7 @@ nav.cat a.on{background:var(--marca);color:var(--txm)}
 <div class="barra"><button class="b ac ped" id="ver" hidden>Ver pedido</button><button class="b ws" id="wsb">Pedir por WhatsApp</button></div>
 <dialog id="res"><div class="res" id="resi"></div></dialog><dialog id="ficha" aria-label="Detalle del plato"><div class="fi" id="fi"></div></dialog><dialog id="foto"></dialog>
 <div class="toast" id="toast" role="status"></div>
-<script>const D={"plantilla": "carta", "servicios": null, "carta": [{"t": "Platos de la casa", "i": [{"id": "pastel", "n": "Pastel de choclo", "d": "Gratinado en paila de greda.", "foto": "08.jpg", "tag": "En greda"}, {"id": "cazuela", "n": "Cazuela", "d": "Con zapallo, papa, choclo y cilantro, en plato de greda.", "foto": "09.jpg"}, {"id": "porotos", "n": "Porotos", "d": "En greda, con ensalada a la chilena.", "foto": "14.jpg"}, {"id": "sopa", "n": "Sopa de la casa", "d": "Caldo con verduras y cilantro.", "foto": "27.jpg"}, {"id": "tallarines", "n": "Tallarines al pesto con carne", "d": "Tallarines verdes con carne a la plancha.", "foto": "05.jpg"}]}, {"t": "Carnes y fritos", "i": [{"id": "asado", "n": "Carne al jugo con papas fritas", "d": "Con ensalada y jugo natural.", "foto": "20.jpg"}, {"id": "pollo", "n": "Pollo con ensalada surtida", "d": "Con ensalada de la huerta.", "foto": "19.jpg"}, {"id": "pescado", "n": "Pescado frito", "d": "Con ensalada y sopaipilla.", "foto": "25.jpg"}]}, {"t": "De la cocina chilena", "i": [{"id": "humitas", "n": "Humitas", "d": "En su hoja, en temporada.", "foto": "24.jpg", "tag": "Temporada"}, {"id": "empanadas", "n": "Empanadas", "d": "De horno y fritas.", "foto": "21.jpg"}, {"id": "sopaipillas", "n": "Sopaipillas", "d": "Para acompañar el almuerzo.", "foto": "09.jpg"}]}], "semana": [["12:30", "16:00"], ["12:30", "16:00"], ["12:30", "16:00"], ["12:30", "16:00"], ["12:30", "16:00"], ["13:00", "16:00"], ["13:00", "16:00"]], "reserva_url": null, "reserva_nombre": null};
+<script>const D={"plantilla": "carta", "servicios": null, "carta": [{"t": "Platos de la casa", "i": [{"id": "pastel", "n": "Pastel de choclo", "d": "Gratinado en paila de greda.", "foto": "08.jpg", "tag": "En greda"}, {"id": "cazuela", "n": "Cazuela", "d": "Con zapallo, papa, choclo y cilantro, en plato de greda.", "foto": "09.jpg"}, {"id": "porotos", "n": "Porotos", "d": "En greda, con ensalada a la chilena.", "foto": "14.jpg"}, {"id": "sopa", "n": "Sopa de la casa", "d": "Caldo con verduras y cilantro.", "foto": "27.jpg"}, {"id": "tallarines", "n": "Tallarines al pesto con carne", "d": "Tallarines verdes con carne a la plancha.", "foto": "05.jpg"}]}, {"t": "Carnes y fritos", "i": [{"id": "asado", "n": "Carne al jugo con papas fritas", "d": "Con ensalada y jugo natural.", "foto": "20.jpg"}, {"id": "pollo", "n": "Pollo con ensalada surtida", "d": "Con ensalada de la huerta.", "foto": "19.jpg"}, {"id": "pescado", "n": "Pescado frito", "d": "Con ensalada y sopaipilla.", "foto": "25.jpg"}]}, {"t": "De la cocina chilena", "i": [{"id": "humitas", "n": "Humitas", "d": "En su hoja, en temporada.", "foto": "24.jpg", "tag": "Temporada"}, {"id": "empanadas", "n": "Empanadas", "d": "De horno y fritas.", "foto": "21.jpg"}, {"id": "sopaipillas", "n": "Sopaipillas", "d": "Para acompañar el almuerzo.", "foto": "09.jpg"}]}], "semana": [["12:30", "16:00"], ["12:30", "16:00"], ["12:30", "16:00"], ["12:30", "16:00"], ["12:30", "16:00"], ["13:00", "16:00"], ["13:00", "16:00"]], "reserva_url": null, "reserva_nombre": null, "flujo": null};
 const $=s=>document.querySelector(s),pesos=n=>"$"+Number(n).toLocaleString("es-CL");
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const DIAS=["Lunes","Martes","Miércoles","Jueves","Viernes","Sábado","Domingo"];
@@ -135,17 +135,19 @@ $("#foto").addEventListener("click",()=>$("#foto").close());
 if(D.plantilla==="servicios"){
   let sel={};const S=D.servicios.map(s=>s.nombre);
   const dias=()=>{const r=[];let x=new Date();while(r.length<5){const k=(x.getDay()+6)%7;if(!D.semana||D.semana[k])r.push(new Date(x));x.setDate(x.getDate()+1)}return r};
-  function pintar(){const hs=["10:00","11:00","12:30","15:00","16:30","18:00","19:00"];
-   $("#resi").innerHTML=`<button class="x" aria-label="Cerrar">×</button><h2>Reserva tu hora</h2><p class="lead" style="margin:0">Tres toques y listo.</p>
-   <div class="paso"><b>1. ¿Qué te haces?</b><div class="ops">${S.map(n=>`<button data-k="s" data-v="${esc(n)}" aria-pressed="${sel.s===n}">${esc(n)}</button>`).join("")}</div></div>
-   <div class="paso"><b>2. ¿Qué día?</b><div class="ops">${dias().map(x=>{const v=x.toLocaleDateString("es-CL",{weekday:"short",day:"numeric"});return `<button data-k="d" data-v="${v}" aria-pressed="${sel.d===v}">${v}</button>`}).join("")}</div></div>
-   <div class="paso"><b>3. ¿A qué hora?</b><div class="ops">${hs.map((v,i)=>`<button data-k="h" data-v="${v}" aria-pressed="${sel.h===v}" ${i===2||i===5?"disabled":""}>${v}</button>`).join("")}</div></div>
-   <button class="b ac fin" id="fin">${sel.s&&sel.d&&sel.h?`Confirmar: ${esc(sel.s)}, ${sel.d} a las ${sel.h}`:"Elige servicio, día y hora"}</button>`}
+  const F=D.flujo||{};
+  function pintar(){const hs=F.o3||["10:00","11:00","12:30","15:00","16:30","18:00","19:00"];
+   const o2=F.o2||dias().map(x=>x.toLocaleDateString("es-CL",{weekday:"short",day:"numeric"}));
+   $("#resi").innerHTML=`<button class="x" aria-label="Cerrar">×</button><h2>${esc(F.titulo||"Reserva tu hora")}</h2><p class="lead" style="margin:0">Tres toques y listo.</p>
+   <div class="paso"><b>${esc(F.p1||"1. ¿Qué te haces?")}</b><div class="ops">${S.map(n=>`<button data-k="s" data-v="${esc(n)}" aria-pressed="${sel.s===n}">${esc(n)}</button>`).join("")}</div></div>
+   <div class="paso"><b>${esc(F.p2||"2. ¿Qué día?")}</b><div class="ops">${o2.map(v=>`<button data-k="d" data-v="${esc(v)}" aria-pressed="${sel.d===v}">${esc(v)}</button>`).join("")}</div></div>
+   <div class="paso"><b>${esc(F.p3||"3. ¿A qué hora?")}</b><div class="ops">${hs.map((v,i)=>`<button data-k="h" data-v="${esc(v)}" aria-pressed="${sel.h===v}" ${!F.o3&&(i===2||i===5)?"disabled":""}>${esc(v)}</button>`).join("")}</div></div>
+   <button class="b ac fin" id="fin">${sel.s&&sel.d&&sel.h?(F.boton||"Confirmar")+`: ${esc(sel.s)}, ${esc(sel.d)}`:"Completa los 3 pasos"}</button>`}
   document.addEventListener("click",e=>{if(e.target.closest("[data-reservar]")){pintar();$("#res").showModal()}});
   $("#res").addEventListener("click",e=>{
    if(e.target===$("#res")||e.target.closest(".x"))return $("#res").close();
    const o=e.target.closest("[data-k]");if(o){sel[o.dataset.k]=o.dataset.v;pintar()}
-   if(e.target.closest("#fin")&&sel.s&&sel.d&&sel.h){$("#res").close();toast(`Listo: ${sel.s}, ${sel.d} a las ${sel.h}. `+(D.reserva_url?`En su página, la reserva entra directo a su ${D.reserva_nombre||"agenda"}.`:"En su página, la reserva les llega por WhatsApp."));sel={}}
+   if(e.target.closest("#fin")&&sel.s&&sel.d&&sel.h){$("#res").close();toast(F.fin?F.fin:`Listo: ${sel.s}, ${sel.d} a las ${sel.h}. `+(D.reserva_url?`En su página, la reserva entra directo a su ${D.reserva_nombre||"agenda"}.`:"En su página, la reserva les llega por WhatsApp."));sel={}}
   });
 }else{
   const todo=D.carta.flatMap(c=>c.i),ped={};let q=1,act=null;
