@@ -1,95 +1,170 @@
 <!DOCTYPE html>
-<html lang="es">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<title>Quick Lunch Alemán · Sándwiches en Apoquindo</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600&display=swap" rel="stylesheet">
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Quick Lunch Alemán · muestra de Letrero Digital</title><meta name="robots" content="noindex, nofollow"><meta name="theme-color" content="#c8102e">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Germania+One:wght@400&family=Public+Sans:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/01.jpg">
 <style>
-/* Plan: fuente de soda santiaguina. Mostaza, kétchup, palta y azulejo blanco.
-   Tipo: Archivo Black grande como letrero de mesón + Archivo. El gesto: un sándwich gigante en capas, cada capa es un ingrediente. */
-:root{--mostaza:#f2b705;--ketchup:#c8202f;--palta:#7aa33b;--azulejo:#ffffff;--tinta:#1a1410;--pan:#e0a458}
+:root{--marca:#c8102e;--marca2:#141414;--txm:#ffffff;--acento:#ffcc00;--txa:#111111;--leg:#c8102e;--suave:#fbecee;--linea:#f5d4d9;--tinta:#16181a;--mu:#5a6066}
 *{box-sizing:border-box}
-body{margin:0;background:var(--azulejo);color:var(--tinta);font:17px/1.55 Archivo,system-ui,sans-serif}
-.aviso{background:var(--tinta);color:#fff;font-size:14px;text-align:center;padding:8px 14px}
-.hero{background:var(--mostaza);padding:30px 20px;overflow:hidden}
-.in{max-width:1080px;margin:0 auto;display:grid;gap:22px;align-items:center}
-@media(min-width:820px){.in{grid-template-columns:1.1fr 1fr}}
-h1{font-family:"Archivo Black",sans-serif;font-size:clamp(42px,9vw,84px);line-height:.95;margin:0;text-wrap:balance}
-.hero p{font-size:20px;margin:14px 0 0;max-width:26em}
-.abierto{display:inline-block;margin-top:16px;background:var(--tinta);color:var(--mostaza);font-weight:600;padding:8px 14px;border-radius:8px}
-.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
-.btn{display:inline-flex;align-items:center;min-height:50px;padding:10px 22px;border-radius:12px;font-weight:600;font-size:18px;text-decoration:none}
-.btn.call{background:var(--ketchup);color:#fff}
-.btn.sec{background:#fff;color:var(--tinta)}
-.btn:focus-visible{outline:3px solid var(--tinta);outline-offset:3px}
-svg{width:100%;height:auto;display:block}
-main{max-width:1080px;margin:0 auto;padding:40px 20px}
-h2{font-family:"Archivo Black",sans-serif;font-size:clamp(28px,5vw,40px);line-height:1.05;margin:0 0 16px}
-.carta{display:grid;gap:12px}
-@media(min-width:720px){.carta{grid-template-columns:repeat(3,1fr)}}
-.item{border:3px solid var(--tinta);border-radius:14px;padding:16px}
-.item h3{margin:0 0 4px;font-size:22px}
-.item p{margin:0;color:#4a4038}
-.franja{background:repeating-linear-gradient(90deg,var(--ketchup) 0 40px,#fff 40px 80px);height:14px}
-.dos{display:grid;gap:32px;margin-top:40px}
-@media(min-width:760px){.dos{grid-template-columns:1fr 1fr}}
-blockquote{margin:0 0 16px;font-size:18px}
-blockquote footer{font-size:14px;color:#6b5f55}
-.pie{background:var(--tinta);color:#f6e7c0;text-align:center;padding:22px;font-size:14px}
-</style>
-</head>
-<body>
-<div class="aviso">Propuesta de diseño para Quick Lunch Alemán · no es su sitio oficial</div>
-<header class="hero">
-  <div class="in">
-    <div>
-      <h1>Quick Lunch Alemán</h1>
-      <p>Churrascos, completos y hot dogs grandes, con pan e ingredientes frescos. En Av. Apoquindo 6240.</p>
-      <span class="abierto">Todos los días de 12:30 a 00:00 · ★ 4,4 con 2.843 reseñas</span>
-      <div class="cta">
-        <a class="btn call" href="tel:+56229839241">Llamar · 22 983 9241</a>
-        <a class="btn sec" href="https://www.google.com/maps/search/?api=1&query=Quick+Lunch+Aleman+Av.+Apoquindo+6240">Cómo llegar</a>
-      </div>
-    </div>
-    <svg viewBox="0 0 460 300" role="img" aria-label="Dibujo de un churrasco gigante con sus capas">
-      <ellipse cx="230" cy="80" rx="200" ry="62" fill="#e0a458"/>
-      <ellipse cx="230" cy="70" rx="185" ry="48" fill="#eab774"/>
-      <g fill="#f8e7c4"><ellipse cx="170" cy="58" rx="9" ry="4"/><ellipse cx="230" cy="48" rx="9" ry="4"/><ellipse cx="290" cy="60" rx="9" ry="4"/><ellipse cx="200" cy="80" rx="9" ry="4"/><ellipse cx="265" cy="84" rx="9" ry="4"/></g>
-      <path d="M40 125 Q80 108 120 125 T200 125 T280 125 T360 125 T430 125 L430 140 L40 140Z" fill="#7aa33b"/>
-      <rect x="38" y="138" width="384" height="22" rx="8" fill="#c8202f"/>
-      <rect x="34" y="158" width="392" height="34" rx="12" fill="#6b3a1e"/>
-      <path d="M40 192 Q90 210 140 192 T240 192 T340 192 T425 192 L425 204 L40 204Z" fill="#f6f0dc"/>
-      <path d="M36 200 L424 200 L420 222 Q230 262 40 222Z" fill="#e0a458"/>
-      <ellipse cx="230" cy="270" rx="170" ry="14" fill="rgba(0,0,0,.12)"/>
-    </svg>
-  </div>
-</header>
-<div class="franja" aria-hidden="true"></div>
-<main>
-  <h2>Lo que se pide en el mesón</h2>
-  <div class="carta">
-    <div class="item"><h3>Churrasco</h3><p>El favorito de sus clientes, «una experiencia de sabor».</p></div>
-    <div class="item"><h3>Completos y hot dogs</h3><p>«Exageradamente grandes y deliciosos.»</p></div>
-    <div class="item"><h3>Sándwiches</h3><p>Pan e ingredientes frescos, porciones muy buenas.</p></div>
-  </div>
-  <p style="font-size:14px;color:#6b5f55">La carta completa con precios se agrega con los datos del local.</p>
-  <div class="dos">
-    <section>
-      <h2>Horario</h2>
-      <p style="font-size:20px">Lunes a domingo<br><strong>12:30 a 00:00</strong></p>
-      <p style="font-size:14px;color:#6b5f55">Horario según Google Maps. En feriados puede cambiar.</p>
-      <p>Av. Apoquindo 6240, Las Condes<br>Teléfono: <strong>22 983 9241</strong></p>
-    </section>
-    <section>
-      <h2>Reseñas</h2>
-      <blockquote>«Exageradamente grandes y deliciosos los sándwiches y hot dogs, muy rico y bien atendidos; el pan y los ingredientes, todo fresquito y bueno.»<footer>Reseña en Google</footer></blockquote>
-      <blockquote>«Los sándwiches son realmente exquisitos. Cuando pides un churrasco es realmente una experiencia de sabor.»<footer>Reseña en Google</footer></blockquote>
-    </section>
-  </div>
-</main>
-<footer class="pie">Quick Lunch Alemán · Av. Apoquindo 6240, Las Condes</footer>
-</body>
-</html>
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.55 "Public Sans",system-ui,sans-serif;color:var(--tinta);background:#fff;padding-bottom:90px}
+h1,h2,h3{font-family:"Germania One",system-ui,sans-serif;margin:0;line-height:1.04;font-weight:400}
+button{font:inherit;cursor:pointer;color:inherit}
+img{max-width:100%}
+:focus-visible{outline:3px solid var(--acento);outline-offset:2px}
+.demo{background:#111;color:#fff;font-size:12.5px;text-align:center;padding:7px 12px}.demo a{color:#fff;font-weight:700}
+.hero{position:relative;min-height:min(86vh,760px);display:flex;align-items:flex-end;color:#fff;background:var(--marca2);overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 50%;animation:acerca 14s ease-out both}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 0%,rgba(0,0,0,.15) 40%,var(--marca2) 96%)}
+.hero .tx{position:relative;z-index:1;padding:24px 20px 30px;width:100%;max-width:760px;margin:0 auto}
+.logo{width:92px;height:92px;border-radius:50%;object-fit:cover;background:#fff;border:4px solid #fff;box-shadow:0 6px 24px rgba(0,0,0,.35);display:block;margin-bottom:14px;animation:pum .7s cubic-bezier(.2,1.6,.4,1) .15s both}
+.hero h1{font-size:clamp(44px,12.5vw,92px);letter-spacing:-.01em;text-wrap:balance;animation:sube .7s ease-out .25s both}
+.hero p.baj{margin:10px 0 0;font-size:18px;max-width:34ch;animation:sube .7s ease-out .4s both}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;animation:sube .7s ease-out .55s both}
+.chip{font-size:13px;font-weight:700;padding:5px 11px;border-radius:99px;background:rgba(255,255,255,.18);backdrop-filter:blur(4px)}
+.chip.ab{background:#1f9d55}.chip.ce{background:#b23a2e}
+.chip.ab::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#c8ffd9;margin-right:6px;animation:late 1.6s infinite}
+.cta{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap;animation:sube .7s ease-out .7s both}
+.b{min-height:50px;padding:12px 20px;border-radius:14px;border:0;font-weight:800;font-size:16px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.b.ac{background:var(--acento);color:var(--txa)}.b.ws{background:#1f9d55;color:#fff}.b.ln{background:transparent;color:inherit;border:2px solid currentColor}.b.mc{background:var(--marca);color:var(--txm)}
+.cinta{background:var(--acento);color:var(--txa);overflow:hidden;white-space:nowrap;font-family:"Germania One",system-ui;font-weight:400;font-size:20px;padding:12px 0;border-block:3px solid var(--marca2)}
+.cinta div{display:inline-block;animation:corre 26s linear infinite}
+.cinta span{padding:0 18px}.cinta span::after{content:"✦";margin-left:36px;opacity:.7}
+main{max-width:760px;margin:0 auto;padding:0 18px}
+section{padding:46px 0 6px}
+section>h2{font-size:clamp(30px,8vw,42px);margin-bottom:6px;color:var(--leg)}
+.lead{color:var(--mu);margin:0 0 16px}
+.estrella{display:grid;gap:0;background:var(--marca);color:var(--txm);border-radius:24px;overflow:hidden;margin-top:34px;box-shadow:0 18px 40px -18px var(--marca2)}
+.estrella img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.estrella .t{padding:20px 20px 24px;position:relative}
+.sello{position:absolute;top:-30px;right:18px;background:var(--acento);color:var(--txa);font-weight:800;font-size:13px;padding:10px 12px;border-radius:50%;width:86px;height:86px;display:grid;place-items:center;text-align:center;line-height:1.1;transform:rotate(-12deg);box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.estrella h2{font-size:clamp(28px,7.5vw,40px);color:inherit;max-width:16ch}
+.estrella p{margin:10px 0 0;opacity:.95}
+@media(min-width:720px){.estrella{grid-template-columns:1.1fr 1fr;align-items:center}.estrella img{height:100%;aspect-ratio:auto}}
+.sv{display:grid;grid-template-columns:auto 1fr auto;gap:4px 14px;align-items:center;padding:14px 0;border-top:1px solid var(--linea)}
+.sv img,.sv i{width:62px;height:62px;border-radius:14px;object-fit:cover;background:var(--suave)}
+.sv i{display:grid;place-items:center;font-style:normal;font-family:"Germania One";font-size:24px;color:var(--leg)}
+.sv h3{font-family:"Public Sans";font-size:17px;font-weight:700}
+.sv span{color:var(--mu);font-size:14px}
+.sv b{font-size:16px;white-space:nowrap}.sv b.ac{color:var(--mu);font-weight:600;font-size:13.5px}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.gal button{padding:0;border:0;border-radius:12px;overflow:hidden;aspect-ratio:1;background:var(--suave)}
+.gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+.gal button:hover img{transform:scale(1.05)}
+.gal button:first-child{grid-column:span 2;grid-row:span 2}
+.rv{background:var(--suave);border-radius:18px;padding:16px 18px;margin-top:10px;border-left:5px solid var(--acento)}
+.rv .st{color:var(--leg);letter-spacing:2px;font-size:14px}
+.rv p{margin:6px 0 4px}.rv small{color:var(--mu)}
+.nota-g{display:flex;align-items:baseline;gap:10px;margin:0 0 8px}.nota-g b{font-family:"Germania One";font-size:54px;color:var(--leg);line-height:1}
+table{width:100%;border-collapse:collapse}td{padding:9px 0;border-top:1px solid var(--linea)}td+td{text-align:right}tr.hoy td{font-weight:800;color:var(--leg)}
+.donde{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.qr{display:flex;gap:16px;align-items:center;background:var(--suave);border-radius:18px;padding:16px;margin-top:30px}
+.qr svg{width:110px;height:auto;flex:none;border-radius:8px}
+.cred{font-size:12px;color:var(--mu);padding:34px 0 20px}.cred a{color:var(--mu)}
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:9;display:flex;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-top:1px solid var(--linea)}
+.barra .b{flex:1}
+dialog{border:0;padding:0;border-radius:22px;width:min(600px,94vw);max-height:92vh;overflow:auto}
+dialog::backdrop{background:rgba(10,12,14,.62)}
+.res{padding:20px}.res h2{font-size:30px;margin-bottom:4px;color:var(--leg)}
+.paso{margin-top:16px}.paso>b{display:block;margin-bottom:8px}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.ops button{min-height:44px;padding:8px 14px;border-radius:12px;border:2px solid var(--linea);background:#fff;font-weight:700}
+.ops button[aria-pressed=true]{border-color:var(--marca);background:var(--marca);color:var(--txm)}
+.ops button:disabled{opacity:.35;text-decoration:line-through}
+.res .fin{margin-top:18px;width:100%}
+.x{float:right;width:44px;height:44px;border-radius:50%;border:0;background:var(--suave);font-size:22px}
+#foto{background:transparent;width:auto}#foto img{display:block;max-width:94vw;max-height:88vh;border-radius:14px}
+.toast{position:fixed;left:50%;bottom:88px;transform:translateX(-50%);background:#111;color:#fff;padding:12px 16px;border-radius:12px;font-size:14px;max-width:90vw;z-index:20;opacity:0;pointer-events:none;transition:opacity .2s}.toast.on{opacity:1}
+/* carta */
+nav.cat{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--linea);display:flex;gap:6px;overflow-x:auto;padding:10px 12px;scrollbar-width:none}
+nav.cat a{flex:none;text-decoration:none;color:var(--tinta);font-weight:700;font-size:14px;padding:8px 14px;border-radius:99px;background:var(--suave)}
+nav.cat a.on{background:var(--marca);color:var(--txm)}
+.dia{margin:26px 0 0;border-radius:22px;background:var(--acento);color:var(--txa);padding:18px;display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:end;transform:rotate(-1deg)}
+.dia h2{font-size:26px;color:inherit}.dia p{margin:0;font-size:15px}.dia b{font-family:"Germania One";font-size:28px}
+.it{display:grid;grid-template-columns:76px 1fr auto;gap:12px;align-items:center;padding:12px 0;border:0;border-top:1px solid var(--linea);background:none;width:100%;text-align:left}
+.it img,.it i{width:76px;height:76px;border-radius:16px;object-fit:cover;background:var(--suave)}
+.it i{display:grid;place-items:center;font-style:normal;font-family:"Germania One";font-size:28px;color:var(--leg)}
+.it h3{font-family:"Public Sans";font-weight:700;font-size:16.5px}
+.it p{margin:2px 0 0;font-size:13.5px;color:var(--mu);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.it .pr{font-weight:800;white-space:nowrap}.it .pr.ac{font-weight:600;color:var(--mu);font-size:12.5px}
+.tag{display:inline-block;font-size:11px;font-weight:800;color:var(--txa);background:var(--acento);border-radius:6px;padding:1px 6px;margin-left:6px;vertical-align:2px}
+#ficha{margin:auto auto 0;width:100%;max-width:640px;border-radius:22px 22px 0 0}
+@media(min-width:700px){#ficha{margin:auto;border-radius:22px}}
+.fi{position:relative}.fi img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.fi .tx{padding:18px 18px 22px}.fi h2{font-size:30px;color:var(--leg)}
+.fi .pr{font-family:"Germania One";font-size:26px;margin-top:6px}
+.fi p{margin:10px 0 0}.fi ul{margin:10px 0 0;padding-left:18px;color:var(--mu);font-size:14.5px}
+.cerrar{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:22px}
+.cant{display:flex;align-items:center;gap:14px;margin-top:16px}
+.cant button{width:44px;height:44px;border-radius:12px;border:2px solid var(--linea);background:#fff;font-size:22px;font-weight:700}
+.cant output{font-weight:800;font-size:20px;min-width:2ch;text-align:center}
+.add{margin-top:16px;width:100%}
+.ped[hidden]{display:none}
+@keyframes acerca{from{transform:scale(1.12)}to{transform:scale(1)}}
+@keyframes pum{from{transform:scale(.7) rotate(-14deg)}to{transform:none}}
+@keyframes sube{from{transform:translateY(22px)}to{transform:none}}
+@keyframes corre{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes late{50%{opacity:.3}}
+@media (prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+<div class="demo">Muestra gratis hecha por <a href="https://letrerodigital.cl/">Letrero Digital</a> para Quick Lunch Alemán · no es su página oficial</div>
+<header class="hero"><img src="img/01.jpg" alt="" fetchpriority="high">
+<div class="tx"><h1>Quick Lunch Alemán</h1><p class="baj">Sándwiches especiales de la casa, crudos y schop en Apoquindo 6240, con terraza bajo los quitasoles. Abierto todos los días hasta la medianoche.</p>
+<div class="chips"><span class="chip" id="estado">·</span><span class="chip">★ 4,4 · 843 reseñas</span><span class="chip">Todos los días hasta las 00:00</span><span class="chip">Terraza</span></div><div class="cta"><a class="b ac" href="#carta">Ver la carta</a><button class="b ln" data-ws>Llamar</button></div></div></header><div class="cinta" aria-hidden="true"><div><span>Alemán 1</span><span>Kayser</span><span>Corleone</span><span>Pancho Villa</span><span>Vergel</span><span>Barros Luco</span><span>Crudo</span><span>Schop</span><span>Alemán 1</span><span>Kayser</span><span>Corleone</span><span>Pancho Villa</span><span>Vergel</span><span>Barros Luco</span><span>Crudo</span><span>Schop</span><span>Alemán 1</span><span>Kayser</span><span>Corleone</span><span>Pancho Villa</span><span>Vergel</span><span>Barros Luco</span><span>Crudo</span><span>Schop</span><span>Alemán 1</span><span>Kayser</span><span>Corleone</span><span>Pancho Villa</span><span>Vergel</span><span>Barros Luco</span><span>Crudo</span><span>Schop</span><span>Alemán 1</span><span>Kayser</span><span>Corleone</span><span>Pancho Villa</span><span>Vergel</span><span>Barros Luco</span><span>Crudo</span><span>Schop</span><span>Alemán 1</span><span>Kayser</span><span>Corleone</span><span>Pancho Villa</span><span>Vergel</span><span>Barros Luco</span><span>Crudo</span><span>Schop</span></div></div><nav class="cat" aria-label="Secciones de la carta"><a href="#s0" class="on">Sándwiches especiales de la casa</a><a href="#s1" class="">Hamburguesas</a><a href="#s2" class="">Y además</a><a href="#horario">Horario</a></nav><main><div class="estrella"><img src="img/11.jpg" alt="El Alemán 1" loading="lazy"><div class="t"><span class="sello">Especial de la casa</span><h2>El Alemán 1</h2><p>Carne o lomito, queso caliente, tocino, choclo, huevo frito y lechuga. «Exageradamente grandes y deliciosos», dice una reseña en Google.</p><p><button class="b ac" data-plato="aleman1" style="margin-top:6px">Verlo en la carta</button></p></div></div><div id="carta"><section id="s0"><h2>Sándwiches especiales de la casa</h2><button class="it" data-id="aleman1"><img src="img/t_11.jpg" alt="" width="76" height="76" loading="lazy"><span><h3>Alemán 1<span class="tag">De la casa</span></h3><p>Carne o lomito, queso caliente, tocino, choclo, huevo frito y lechuga.</p></span><span class="pr">$11.890</span></button><button class="it" data-id="aleman2"><img src="img/t_05.jpg" alt="" width="76" height="76" loading="lazy"><span><h3>Alemán 2</h3><p>Carne o lomito, palta, tomate, mayonesa, porotos verdes, pepinillos y tocino.</p></span><span class="pr">$11.890</span></button><button class="it" data-id="kayser"><i>K</i><span><h3>Kayser</h3><p>Carne o lomito, queso caliente, huevo frito, tomate, ají verde y tocino.</p></span><span class="pr">$11.890</span></button><button class="it" data-id="kasan"><img src="img/t_12.jpg" alt="" width="76" height="76" loading="lazy"><span><h3>Kasan</h3><p>Carne o lomito, jamón, tocino, queso caliente y tomate.</p></span><span class="pr">$11.890</span></button><button class="it" data-id="corleone"><i>C</i><span><h3>Corleone</h3><p>Carne o lomito, tomate, porotos verdes, huevo frito, ají verde y lechuga.</p></span><span class="pr">$10.990</span></button><button class="it" data-id="pancho"><i>P</i><span><h3>Pancho Villa</h3><p>Carne o lomito, huevo frito, tomate, choclo y lechuga.</p></span><span class="pr">$10.690</span></button><button class="it" data-id="vergel"><i>V</i><span><h3>Vergel</h3><p>Carne o lomito, porotos verdes, palta, choclo y lechuga.</p></span><span class="pr">$11.190</span></button><button class="it" data-id="serrano"><i>S</i><span><h3>Serrano</h3><p>Carne o lomito, queso caliente, choricillo y huevo frito.</p></span><span class="pr">$10.890</span></button><button class="it" data-id="barbaro"><i>B</i><span><h3>Bárbaro</h3><p>Lomito, choricillo, huevo frito, choclo, mayonesa y pimentón.</p></span><span class="pr">$10.790</span></button><button class="it" data-id="suizo"><i>S</i><span><h3>Suizo</h3><p>Carne, tocino, palta, mayonesa, tomate, choclo, pimentón y ají verde.</p></span><span class="pr">$11.890</span></button><button class="it" data-id="chorilom"><i>C</i><span><h3>Chorilom</h3><p>Lomo, choricillo, queso caliente, tomate, orégano y ají verde.</p></span><span class="pr">$11.290</span></button></section><section id="s1"><h2>Hamburguesas</h2><button class="it" data-id="alemana"><img src="img/t_24.jpg" alt="" width="76" height="76" loading="lazy"><span><h3>Alemana</h3><p>Queso caliente, tomate, cebolla, pepinillo y lechuga.</p></span><span class="pr">$10.890</span></button><button class="it" data-id="italiana"><img src="img/t_28.jpg" alt="" width="76" height="76" loading="lazy"><span><h3>Italiana</h3><p>Tocino, choclo, porotos verdes, mayonesa, tomate y ají verde.</p></span><span class="pr">$11.190</span></button><button class="it" data-id="espanola"><i>E</i><span><h3>Española</h3><p>Jamón, tocino, huevo frito, queso caliente, tomate y mayonesa.</p></span><span class="pr">$11.890</span></button></section><section id="s2"><h2>Y además</h2><button class="it" data-id="crudo"><img src="img/t_15.jpg" alt="" width="76" height="76" loading="lazy"><span><h3>Crudo</h3><p>Con pepinillos y pan.</p></span><span class="pr ac">a confirmar</span></button><button class="it" data-id="vienesa"><img src="img/t_07.jpg" alt="" width="76" height="76" loading="lazy"><span><h3>Vienesa</h3><p>Con salsas en la mesa.</p></span><span class="pr ac">a confirmar</span></button><button class="it" data-id="schop"><img src="img/t_08.jpg" alt="" width="76" height="76" loading="lazy"><span><h3>Schop</h3><p>Cerveza de barril.</p></span><span class="pr ac">a confirmar</span></button></section></div><div class="qr"><svg width="185" height="185" class="segno"><g transform="scale(5)"><path fill="#fff" d="M0 0h37v37h-37z"/><path class="qrline" stroke="#111" d="M2 2.5h7m2 0h1m3 0h1m2 0h1m1 0h6m2 0h7m-33 1h1m5 0h1m2 0h1m1 0h8m2 0h2m3 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m1 0h2m2 0h1m2 0h1m3 0h4m1 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h4m1 0h1m3 0h1m1 0h1m2 0h1m3 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h2m1 0h3m2 0h1m1 0h4m1 0h1m2 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m1 0h1m1 0h8m8 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-25 1h1m3 0h1m1 0h2m3 0h4m1 0h1m-25 1h1m1 0h5m2 0h2m2 0h1m1 0h1m1 0h1m1 0h1m2 0h1m1 0h1m1 0h5m-31 1h4m7 0h1m1 0h1m2 0h4m3 0h1m2 0h2m1 0h2m1 0h1m-33 1h1m1 0h5m5 0h4m2 0h1m2 0h1m6 0h1m1 0h2m-30 1h1m1 0h2m5 0h2m1 0h1m1 0h1m1 0h2m1 0h2m1 0h3m1 0h4m-32 1h1m2 0h2m1 0h1m1 0h1m2 0h2m4 0h3m2 0h2m4 0h2m1 0h1m-32 1h6m10 0h6m1 0h1m2 0h1m2 0h4m-31 1h1m2 0h3m3 0h1m1 0h4m1 0h1m1 0h2m3 0h2m2 0h3m-30 1h1m7 0h3m1 0h3m3 0h3m2 0h3m1 0h2m-31 1h1m1 0h1m1 0h1m1 0h4m1 0h4m2 0h1m2 0h1m1 0h4m1 0h3m2 0h1m-33 1h2m2 0h2m1 0h1m1 0h1m7 0h1m1 0h5m2 0h2m1 0h4m-33 1h1m5 0h1m1 0h4m3 0h1m4 0h1m3 0h5m1 0h2m-32 1h4m1 0h1m3 0h1m11 0h2m2 0h7m-31 1h1m1 0h2m1 0h1m4 0h2m2 0h1m1 0h1m1 0h2m1 0h1m1 0h2m1 0h3m1 0h2m-33 1h4m1 0h1m1 0h1m1 0h1m1 0h2m3 0h1m1 0h4m1 0h2m1 0h1m3 0h1m1 0h1m-33 1h1m1 0h2m1 0h6m2 0h1m1 0h2m4 0h1m3 0h5m1 0h1m-32 1h1m1 0h1m2 0h1m1 0h1m1 0h3m2 0h3m1 0h1m1 0h2m1 0h3m1 0h1m1 0h2m1 0h1m-33 1h1m3 0h3m3 0h1m4 0h1m1 0h1m1 0h1m2 0h1m1 0h6m1 0h2m-25 1h1m1 0h3m1 0h1m1 0h1m1 0h3m1 0h3m3 0h1m1 0h1m1 0h1m-33 1h7m2 0h1m2 0h5m1 0h1m1 0h1m2 0h2m1 0h1m1 0h1m1 0h2m-32 1h1m5 0h1m1 0h3m2 0h4m4 0h4m3 0h5m-33 1h1m1 0h3m1 0h1m1 0h1m2 0h2m1 0h2m1 0h1m6 0h6m1 0h2m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h6m1 0h3m2 0h5m-33 1h1m1 0h3m1 0h1m1 0h3m2 0h3m2 0h1m1 0h1m3 0h1m1 0h2m2 0h1m-31 1h1m5 0h1m2 0h1m5 0h2m1 0h1m1 0h2m3 0h2m1 0h3m-31 1h7m1 0h2m4 0h1m1 0h2m1 0h1m2 0h3m2 0h1m1 0h1m1 0h1"/></g></svg><div><b>Esta carta ya tiene su QR</b><br><span style="color:var(--mu);font-size:14px">Va impreso en cada mesa: el cliente lo escanea y ve todo esto en su celular. Si cambia un precio, se actualiza sin reimprimir.</span></div></div><section><h2>En Apoquindo</h2><p class="lead">Toca una foto para verla grande.</p><div class="gal"><button data-f="06.jpg" data-a="Terraza con quitasoles" aria-label="Ver foto grande"><img src="img/t_06.jpg" alt="Terraza con quitasoles" loading="lazy"></button><button data-f="10.jpg" data-a="La plancha" aria-label="Ver foto grande"><img src="img/t_10.jpg" alt="La plancha" loading="lazy"></button><button data-f="23.jpg" data-a="Sándwich con palta" aria-label="Ver foto grande"><img src="img/t_23.jpg" alt="Sándwich con palta" loading="lazy"></button><button data-f="21.jpg" data-a="Barra" aria-label="Ver foto grande"><img src="img/t_21.jpg" alt="Barra" loading="lazy"></button><button data-f="17.jpg" data-a="Lomito al plato" aria-label="Ver foto grande"><img src="img/t_17.jpg" alt="Lomito al plato" loading="lazy"></button><button data-f="30.jpg" data-a="Letrero de noche" aria-label="Ver foto grande"><img src="img/t_30.jpg" alt="Letrero de noche" loading="lazy"></button></div></section><section><h2>Lo que dicen</h2><div class="nota-g"><b>4,4</b><span>de 5 en Google · 843 reseñas</span></div><div class="rv"><div class="st">★★★★★</div><p>«Exageradamente grandes y deliciosos los sándwiches y hot dogs, muy rico y bien atendidos; el pan y los ingredientes, todo fresquito y bueno.»</p><small>Reseña en Google</small></div><div class="rv"><div class="st">★★★★★</div><p>«Los sándwiches son realmente exquisitos. Cuando pides un churrasco es realmente una experiencia de sabor.»</p><small>Reseña en Google</small></div></section><section id="horario"><h2>Horario y dónde estamos</h2><table id="tabla"></table><p class="lead" style="margin-top:10px">Horario según Google Maps.</p><p style="margin:14px 0 0"><b>Av. Apoquindo 6240</b>, Las Condes</p><div class="donde"><a class="b mc" href="https://www.google.com/maps/search/?api=1&amp;query=Quick%20Lunch%20Alem%C3%A1n%20Av.%20Apoquindo%206240" target="_blank" rel="noopener">Cómo llegar</a></div></section><div class="cred">Muestra hecha por <a href="https://letrerodigital.cl/">Letrero Digital</a> para Quick Lunch Alemán. Fotos y carta de su Google Maps. Los precios y textos se ajustan con el local antes de publicarla.</div></main>
+<div class="barra"><button class="b ac ped" id="ver" hidden>Ver pedido</button><button class="b ws" id="wsb">Llamar para pedir</button></div>
+<dialog id="res"><div class="res" id="resi"></div></dialog><dialog id="ficha" aria-label="Detalle del plato"><div class="fi" id="fi"></div></dialog><dialog id="foto"></dialog>
+<div class="toast" id="toast" role="status"></div>
+<script>const D={"plantilla": "carta", "servicios": null, "carta": [{"t": "Sándwiches especiales de la casa", "i": [{"id": "aleman1", "n": "Alemán 1", "d": "Carne o lomito, queso caliente, tocino, choclo, huevo frito y lechuga.", "p": 11890, "foto": "11.jpg", "tag": "De la casa"}, {"id": "aleman2", "n": "Alemán 2", "d": "Carne o lomito, palta, tomate, mayonesa, porotos verdes, pepinillos y tocino.", "p": 11890, "foto": "05.jpg"}, {"id": "kayser", "n": "Kayser", "d": "Carne o lomito, queso caliente, huevo frito, tomate, ají verde y tocino.", "p": 11890}, {"id": "kasan", "n": "Kasan", "d": "Carne o lomito, jamón, tocino, queso caliente y tomate.", "p": 11890, "foto": "12.jpg"}, {"id": "corleone", "n": "Corleone", "d": "Carne o lomito, tomate, porotos verdes, huevo frito, ají verde y lechuga.", "p": 10990}, {"id": "pancho", "n": "Pancho Villa", "d": "Carne o lomito, huevo frito, tomate, choclo y lechuga.", "p": 10690}, {"id": "vergel", "n": "Vergel", "d": "Carne o lomito, porotos verdes, palta, choclo y lechuga.", "p": 11190}, {"id": "serrano", "n": "Serrano", "d": "Carne o lomito, queso caliente, choricillo y huevo frito.", "p": 10890}, {"id": "barbaro", "n": "Bárbaro", "d": "Lomito, choricillo, huevo frito, choclo, mayonesa y pimentón.", "p": 10790}, {"id": "suizo", "n": "Suizo", "d": "Carne, tocino, palta, mayonesa, tomate, choclo, pimentón y ají verde.", "p": 11890}, {"id": "chorilom", "n": "Chorilom", "d": "Lomo, choricillo, queso caliente, tomate, orégano y ají verde.", "p": 11290}]}, {"t": "Hamburguesas", "i": [{"id": "alemana", "n": "Alemana", "d": "Queso caliente, tomate, cebolla, pepinillo y lechuga.", "p": 10890, "foto": "24.jpg"}, {"id": "italiana", "n": "Italiana", "d": "Tocino, choclo, porotos verdes, mayonesa, tomate y ají verde.", "p": 11190, "foto": "28.jpg"}, {"id": "espanola", "n": "Española", "d": "Jamón, tocino, huevo frito, queso caliente, tomate y mayonesa.", "p": 11890}]}, {"t": "Y además", "i": [{"id": "crudo", "n": "Crudo", "d": "Con pepinillos y pan.", "foto": "15.jpg"}, {"id": "vienesa", "n": "Vienesa", "d": "Con salsas en la mesa.", "foto": "07.jpg"}, {"id": "schop", "n": "Schop", "d": "Cerveza de barril.", "foto": "08.jpg"}]}], "semana": [["12:30", "24:00"], ["12:30", "24:00"], ["12:30", "24:00"], ["12:30", "24:00"], ["12:30", "24:00"], ["12:30", "24:00"], ["12:30", "24:00"]], "reserva_url": null, "reserva_nombre": null, "flujo": null, "tel": true};
+const $=s=>document.querySelector(s),pesos=n=>"$"+Number(n).toLocaleString("es-CL");
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const DIAS=["Lunes","Martes","Miércoles","Jueves","Viernes","Sábado","Domingo"];
+const d=new Date(),hoy=(d.getDay()+6)%7,min=d.getHours()*60+d.getMinutes(),m=t=>{const[a,b]=t.split(":");return +a*60+ +b};
+if(D.semana){
+  const g=[];D.semana.forEach((h,k)=>{const v=h?h[0]+" a "+h[1]:"Cerrado",u=g[g.length-1];if(u&&u.v===v&&k!==hoy&&u.b!==hoy)u.b=k;else g.push({a:k,b:k,v})});
+  $("#tabla").innerHTML=g.map(x=>{const n=x.a===x.b?DIAS[x.a]:DIAS[x.a]+" a "+DIAS[x.b].toLowerCase(),h=x.a===hoy;return `<tr class="${h?"hoy":""}"><td>${n}${h?" (hoy)":""}</td><td>${x.v}</td></tr>`}).join("");
+  const h=D.semana[hoy],ab=h&&min>=m(h[0])&&min<m(h[1]);
+  const e=$("#estado");e.textContent=ab?"Abierto ahora":"Cerrado ahora";e.className="chip "+(ab?"ab":"ce");
+}else{const e=$("#estado");if(e)e.remove()}
+let tt;function toast(s){const t=$("#toast");t.textContent=s;t.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>t.classList.remove("on"),4600)}
+document.addEventListener("click",e=>{
+  if(e.target.closest("[data-ws]"))toast(D.tel?"En su página, este botón llama directo al local.":"En su página, este botón abre su WhatsApp con un saludo ya escrito.");
+  const g=e.target.closest("[data-f]");if(g){$("#foto").innerHTML=`<img src="img/${g.dataset.f}" alt="${esc(g.dataset.a)}">`;$("#foto").showModal()}
+});
+$("#foto").addEventListener("click",()=>$("#foto").close());
+if(D.plantilla==="servicios"){
+  let sel={};const S=D.servicios.map(s=>s.nombre);
+  const dias=()=>{const r=[];let x=new Date();while(r.length<5){const k=(x.getDay()+6)%7;if(!D.semana||D.semana[k])r.push(new Date(x));x.setDate(x.getDate()+1)}return r};
+  const F=D.flujo||{};
+  function pintar(){const hs=F.o3||["10:00","11:00","12:30","15:00","16:30","18:00","19:00"];
+   const o2=F.o2||dias().map(x=>x.toLocaleDateString("es-CL",{weekday:"short",day:"numeric"}));
+   $("#resi").innerHTML=`<button class="x" aria-label="Cerrar">×</button><h2>${esc(F.titulo||"Reserva tu hora")}</h2><p class="lead" style="margin:0">Tres toques y listo.</p>
+   <div class="paso"><b>${esc(F.p1||"1. ¿Qué te haces?")}</b><div class="ops">${S.map(n=>`<button data-k="s" data-v="${esc(n)}" aria-pressed="${sel.s===n}">${esc(n)}</button>`).join("")}</div></div>
+   <div class="paso"><b>${esc(F.p2||"2. ¿Qué día?")}</b><div class="ops">${o2.map(v=>`<button data-k="d" data-v="${esc(v)}" aria-pressed="${sel.d===v}">${esc(v)}</button>`).join("")}</div></div>
+   <div class="paso"><b>${esc(F.p3||"3. ¿A qué hora?")}</b><div class="ops">${hs.map((v,i)=>`<button data-k="h" data-v="${esc(v)}" aria-pressed="${sel.h===v}" ${!F.o3&&(i===2||i===5)?"disabled":""}>${esc(v)}</button>`).join("")}</div></div>
+   <button class="b ac fin" id="fin">${sel.s&&sel.d&&sel.h?(F.boton||"Confirmar")+`: ${esc(sel.s)}, ${esc(sel.d)}`:"Completa los 3 pasos"}</button>`}
+  document.addEventListener("click",e=>{if(e.target.closest("[data-reservar]")){pintar();$("#res").showModal()}});
+  $("#res").addEventListener("click",e=>{
+   if(e.target===$("#res")||e.target.closest(".x"))return $("#res").close();
+   const o=e.target.closest("[data-k]");if(o){sel[o.dataset.k]=o.dataset.v;pintar()}
+   if(e.target.closest("#fin")&&sel.s&&sel.d&&sel.h){$("#res").close();toast(F.fin?F.fin:`Listo: ${sel.s}, ${sel.d} a las ${sel.h}. `+(D.reserva_url?`En su página, la reserva entra directo a su ${D.reserva_nombre||"agenda"}.`:"En su página, la reserva les llega por WhatsApp."));sel={}}
+  });
+}else{
+  const todo=D.carta.flatMap(c=>c.i),ped={};let q=1,act=null;
+  function abrir(id){act=todo.find(x=>x.id===id);q=1;
+   $("#fi").innerHTML=`<button class="cerrar" aria-label="Cerrar">×</button>${act.foto?`<img src="img/${act.foto}" alt="${esc(act.n)}">`:""}<div class="tx"><h2>${esc(act.n)}</h2><div class="pr">${act.p?pesos(act.p):"Precio a confirmar"}</div>${act.d?`<p>${esc(act.d)}</p>`:""}${act.x&&act.x.length?`<ul>${act.x.map(t=>`<li>${esc(t)}</li>`).join("")}</ul>`:""}<div class="cant"><button data-q="-1" aria-label="Uno menos">−</button><output id="q">1</output><button data-q="1" aria-label="Uno más">+</button></div><button class="b mc add" id="add">Agregar al pedido</button></div>`;
+   $("#ficha").showModal()}
+  $("#carta").addEventListener("click",e=>{const b=e.target.closest(".it");if(b)abrir(b.dataset.id)});
+  document.addEventListener("click",e=>{const b=e.target.closest("[data-plato]");if(b)abrir(b.dataset.plato)});
+  $("#ficha").addEventListener("click",e=>{
+   if(e.target===$("#ficha")||e.target.closest(".cerrar"))return $("#ficha").close();
+   const k=e.target.closest("[data-q]");if(k){q=Math.max(1,q+ +k.dataset.q);$("#q").textContent=q}
+   if(e.target.closest("#add")){ped[act.id]=(ped[act.id]||0)+q;$("#ficha").close();barra();toast(`${q} × ${act.n} agregado`)}});
+  function barra(){const n=Object.values(ped).reduce((a,b)=>a+b,0);$("#ver").hidden=!n;$("#ver").textContent=`Ver pedido (${n})`;$("#wsb").textContent=n?(D.tel?"Llamar y pedir":"Enviar pedido"):(D.tel?"Llamar para pedir":"Pedir por WhatsApp")}
+  const texto=()=>{const l=Object.entries(ped).map(([k,v])=>`${v} × ${todo.find(x=>x.id===k).n}`);return l.length?"Hola! Quiero pedir: "+l.join(", "):"Hola! Quiero hacer un pedido"};
+  $("#ver").onclick=()=>toast(texto());
+  $("#wsb").onclick=e=>{e.stopPropagation();toast(D.tel?"En su página, este botón llama al local; el pedido queda anotado en pantalla: «"+texto()+"»":"En su página, este botón abre su WhatsApp con el pedido ya escrito: «"+texto()+"»")};
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)document.querySelectorAll("nav.cat a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}),{rootMargin:"-40% 0px -55% 0px"});
+  document.querySelectorAll("main section[id]").forEach(s=>io.observe(s));
+}
+</script></body></html>
